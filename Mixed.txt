@@ -7433,6 +7433,7 @@ youporn.com$$script:contains(/window\.[\s\S]*?_zone_[\s\S]*?{"zone_id":/)
 #@#.ads_banner
 ##.stickyads:not([style^="width: 32px"], [style^="width: 33px"], [style*="left: -43px"], [style*="-3"][style*="important"][style*="display: block;"], [style*="position: fixed"][style*="-188"], [style*="!important;"][style*="width:"][style*="height:"][style*="position"][style*="left:"][style*="top:"][style*="display"], [data-freestar-ad="123"]):not(:empty)
 ##.ads_banner:not([style^="width: 32px"], [style^="width: 33px"], [style*="left: -43px"], [style*="-3"][style*="important"][style*="display: block;"], [style*="position: fixed"][style*="-188"], [style*="!important;"][style*="width:"][style*="height:"][style*="position"][style*="left:"][style*="top:"][style*="display"]):not(:empty)
+||autoblog.com/.api/admiral
 seen.st#@#.ad--p2
 seen.st#@#._ap_adrecover_ad
 seen.st#%#//scriptlet('trusted-json-set', 'JSON.parse', '$.wall=off')
@@ -7464,6 +7465,7 @@ mega4upload.net#%#//scriptlet('set-constant', '__dlgState.net', 'false')
 mega4upload.net#%#//scriptlet('set-constant', '__dlgState.bait', 'false')
 mega4upload.net#%#//scriptlet('set-constant', '__dlgState.proof', 'false')
 mega4upload.net#%#//scriptlet('prevent-fetch', '/abscloud\.org|llvpn\.com/', 'emptyStr', 'opaque')
+filecatchers.com#%#//scriptlet('set-constant', '__tlm', 'emptyObj')
 /^https:\/\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.[a-z]+\.[a-z]+\/.+\.js/$script,~third-party,domain=filecatchers.com
 filecatchers.com#%#//scriptlet('abort-current-inline-script', 'document.getElementById', '>>>')
 @@||filecatchers.com^$generichide
@@ -7516,7 +7518,8 @@ checktls.com#%#//scriptlet('set-constant', 'adsbygoogle', 'emptyObj')
 checktls.com#%#//scriptlet('set-constant', 'google_tag_manager', 'emptyObj')
 checktls.com#%#//scriptlet('set-constant', 'adsbygoogle.loaded', 'true')
 f4scdn.com,f4stream.com#%#//scriptlet('remove-attr', 'data-block-adblock', '.player-wrap', 'asap stay')
-sextb.cc,sextb.date,sextb.net#%#(()=>{try{const gopd=Object.getOwnPropertyDescriptor;Object.getOwnPropertyDescriptor=function(o,p){try{if(o===window&&typeof p==='string'&&/^__sxf[0-9a-f]{8}$/.test(p))return{value:true,writable:true,enumerable:true,configurable:true}}catch(e){}return gopd(o,p)};const qs=Document.prototype.querySelector;Document.prototype.querySelector=function(s){try{if(typeof s==='string'&&/data-spots|data-spot|data-ad/.test(s))return null}catch(e){}return qs.call(this,s)};let n=0;const fix=()=>{try{if(typeof sxAb!=='undefined'&&sxAb&&typeof sxAb.proof==='function'){sxAb.proof=function(){const l=[];document.querySelectorAll('script[data-spots],script[data-spot],script[data-ad]').forEach(function(el){if(el.src&&l.indexOf(el.src)===-1)l.push(el.src)});return JSON.stringify(l.slice(0,10))};return true}}catch(e){}return false};if(fix())return;const t=setInterval(function(){if(fix()||++n>200)clearInterval(t)},0);document.addEventListener('DOMContentLoaded',fix)}catch(e){}})();
+sextb.cc,sextb.date,sextb.net#%#(()=>{try{const f=Object.freeze;Object.freeze=function(o){try{if(o&&typeof o==="object"&&typeof o.now==="function"&&typeof o.wait==="function"&&typeof o.recheck==="function"&&typeof o.proof==="function"){o.now=function(){return false};o.wait=function(cb){if(typeof cb==="function")cb(false)};o.recheck=function(cb){if(typeof cb==="function")cb(false)};o.proof=function(){const l=[];document.querySelectorAll("script[data-spots],script[data-spot],script[data-ad]").forEach(function(el){if(el.src&&l.indexOf(el.src)===-1)l.push(el.src)});return JSON.stringify(l.slice(0,10))};return o}}catch(e){}return f.call(Object,o)}}catch(e){}})();
+sextb.cc,sextb.date,sextb.net#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{try{const f=Object.freeze;Object.freeze=function(o){try{if(o&&typeof o==="object"&&typeof o.now==="function"&&typeof o.wait==="function"&&typeof o.recheck==="function"&&typeof o.proof==="function"){o.now=function(){return false};o.wait=function(cb){if(typeof cb==="function")cb(false)};o.recheck=function(cb){if(typeof cb==="function")cb(false)};o.proof=function(){const l=[];document.querySelectorAll("script[data-spots],script[data-spot],script[data-ad]").forEach(function(el){if(el.src&&l.indexOf(el.src)===-1)l.push(el.src)});return JSON.stringify(l.slice(0,10))};return o}}catch(e){}return f.call(Object,o)}}catch(e){}})();')
 @@||uploadg.com^$generichide
 uploadg.com#%#(()=>{const t=Function.prototype.toString,e=["ad_banner","adsbygoogle","google_ads_iframe","getComputedStyle","offsetHeight","offsetWidth","clientHeight"],o=t=>t(!1);window.Promise=new Proxy(window.Promise,{construct(n,c,i){try{const n=c[0];if("function"==typeof n){const i=Reflect.apply(t,n,[]);e.every((t=>i.includes(t)))&&(c[0]=o)}}catch{}return Reflect.construct(n,c,i)}})})();
 puregirl.tv#%#//scriptlet('prevent-fetch', 'mode:no-cors')
@@ -7586,11 +7589,11 @@ freemodels.pro#%#//scriptlet('prevent-setTimeout', '{ [native code] }', '600')
 thertstv.com#$#body { overflow: auto !important; }
 thertstv.com#$#body > div#wrapper { filter: none !important; pointer-events: auto !important; }
 thertstv.com#$#body > div[style*="position: fixed; z-index: 2147483647;"] { display: none !important; }
-f4splay.vip,f4scdn.com#$#body > .adsbox.pub_300x250[style] { display: block !important; }
-f4splay.vip,f4scdn.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
-f4splay.vip,f4scdn.com#%#//scriptlet('remove-attr', 'data-block-adblock', '.player-wrap[data-block-adblock]')
-f4splay.vip,f4scdn.com#%#(()=>{const o={apply:(o,t,e)=>{const n=e[0];return"boolean"==typeof n&&!0===n&&(e[0]=!1),Reflect.apply(o,t,e)}},t={apply:(t,e,n)=>{try{const t=n[0];"function"==typeof t&&t.toString().includes("blockAdblock")&&(n[0]=new Proxy(n[0],o))}catch(o){}return Reflect.apply(t,e,n)}};window.Promise.prototype.then=new Proxy(window.Promise.prototype.then,t)})();
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=f4scdn.com|f4splay.vip
+javct.net,f4splay.vip,f4scdn.com#$#body > .adsbox.pub_300x250[style] { display: block !important; }
+javct.net,f4splay.vip,f4scdn.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com')
+javct.net,f4splay.vip,f4scdn.com#%#//scriptlet('remove-attr', 'data-block-adblock', '.player-wrap[data-block-adblock]')
+javct.net,f4splay.vip,f4scdn.com#%#(()=>{const o={apply:(o,t,e)=>{const n=e[0];return"boolean"==typeof n&&!0===n&&(e[0]=!1),Reflect.apply(o,t,e)}},t={apply:(t,e,n)=>{try{const t=n[0];"function"==typeof t&&t.toString().includes("blockAdblock")&&(n[0]=new Proxy(n[0],o))}catch(o){}return Reflect.apply(t,e,n)}};window.Promise.prototype.then=new Proxy(window.Promise.prototype.then,t)})();
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=javct.net|f4scdn.com|f4splay.vip
 nosubapp.com#$#.adblock-gate { display: none !important; }
 nosubapp.com#$#.adblock-locked { overflow: auto !important; }
 livelive24.st,livelive24.com#$##adblockOverlay { display: none !important; }
@@ -14313,6 +14316,9 @@ jagledam.com#@#.google-ads
 businessnovinite.bg###zora-banner
 fofmyanmar.com##div[style*="text-align: center;"] > a > img[style="width: 100%; height: auto"]
 fofmyanmar.com##center > a[rel="noopener noreferrer"] > img
+||katalozi.njuskalo.hr/embed/v*/catalogue-widget.js^$third-party
+vecernji.hr##main.main > section.block:has(> .block__inner > .grid > .grid__item > .banner)
+vecernji.hr##.njukat-catalogue-widget
 cenoteka.rs##div[data-ad-position]
 cenoteka.rs##div[class^="ResponsiveAd-module"]
 ||native.tportal.hr/black-friday/
@@ -15504,6 +15510,8 @@ livesport.ge###footerbanner
 ||livesport.ge/js/banner.js
 ||autopapa.ge/system/content/banners
 autopapa.ge##.top-rek
+gmtvdb.*,gmtvdb.best,gmt7.site##.spu-container
+[$domain=/gmt\d+\.site/]##.spu-container
 evros-news.gr##a[target="blanc"] > img
 evros-news.gr##.theiaStickySidebar > div.widget_custom_html
 evros-news.gr##p > img[style="width: 100%;"]
@@ -24853,13 +24861,12 @@ quora.com#%#(function(){ var observer=new MutationObserver(hide);observer.observ
 arcadeprehacks.com#%#//scriptlet("abort-current-inline-script", "Math.random", "#cpmstar")
 vidbom.com#%#//scriptlet("abort-current-inline-script", "atob", "removeCookie")
 instagram.com#%#!function(){new MutationObserver((function(){document.querySelectorAll("article > div[class] > div[class]").forEach((function(e){Object.keys(e).forEach((function(c){if(c.includes("__reactEvents")||c.includes("__reactProps")){c=e[c];try{c.children?.props?.adFragmentKey?.items&&e.parentNode.remove()}catch(c){}}}))}))})).observe(document,{childList:!0,subtree:!0});}();
-pinterest.*#%#//scriptlet('json-prune-fetch-response', '$..[?(@.call_to_action_text)]', '', 'UserHomefeedResource')
+pinterest.com##div[data-test-id="homefeed-feed"] div[data-test-id="pin"][data-test-pin-id^="A"]:has(a[rel="nofollow"])
+pinterest.com##div[role="list"] > div[data-grid-item="true"]:has(div[data-test-id="pinrep-attribution"])
+pinterest.com#%#//scriptlet('json-prune-xhr-response', '$.resource_response.data[?(@.is_promoted==true)]', '', 'UserHomefeedResource', '', 'jsonpath')
 pinterest.*#%#//scriptlet('json-prune-xhr-response', '$..[?(@.board.privacy=="protected")]', '', 'RelatedModulesResource')
 pinterest.*#%#//scriptlet('json-prune', 'resource_response.data.[-].ad_data')
 pinterest.*#%#//scriptlet('json-prune', '$..data.*[?(@.is_promoted==true || @.story_pin_data.has_affiliate_products==true)]')
-pinterest.*#%#//scriptlet('trusted-json-set', 'Object.defineProperty', '$.value.*[?(@.type=="pin" && @.is_promoted==true)]', '$remove$', '', 'arg:2')
-pinterest.*#%#//scriptlet('trusted-json-set', 'TextDecoder.prototype.decode', '[?(@==$ && @.is_promoted==true && @.ad_data.creative_type && @.pin_promotion_id)]$', 'null')
-pinterest.*#%#//scriptlet('trusted-json-set', 'Object.getPrototypeOf', '$.payload.response.resource_response.data[?(@.type=="pin" && @.is_promoted==true)]', '$remove$', '', 'arg:0')
 pinterest.*#%#//scriptlet('trusted-json-set', 'WeakSet.prototype.add', '$[?(@.type=="pin" && ((@.is_promoted==true && @.ad_data.creative_type && @.pin_promotion_id) || @.story_pin_data.has_affiliate_products==true))]', '$remove$', '', 'arg:0')
 vumoo.life#%#//scriptlet("set-constant", "dtGonza.playeradstime", "-1")
 dvdgayporn.com#%#//scriptlet("set-constant", "dtGonza.playeradstime", "-1")
@@ -26091,7 +26098,6 @@ http://www.ads.$third-party
 /?&subid=*&pid=
 !### HINTS are at the end of file
 !### Temporary ###
-||html-load.com^$popup,badfilter
 4pda.to#$?#.article-gallery-image-container > a[data-lightbox^="post-"]:not(#style_important):has(> img) { display: block !important; }
 ||shieldload.neoseeker.com^$badfilter
 hitomi.la#$#.content > div[class]:not([class*="-"]) { min-height: 40px !important; }
@@ -26195,7 +26201,7 @@ travelbook-magazine.com,techbook-magazine.com,uppercutmma.com,harpersbazaar.fr,g
 ||html-load.com^$script,xmlhttprequest,domain=fitbook-magazine.com|myhomebook-magazine.com|petbook-magazine.com
 petbook-magazine.com,myhomebook-magazine.com,fitbook-magazine.com#%#//scriptlet('trusted-replace-argument', 'Element.prototype.setAttribute', '1', 'replace:/.+(error-report|new Promise|:window|&&window,|\|\|window,|void 0\]|html-load\.com[\s\S]*_onerror).+//g')
 petbook-magazine.com,myhomebook-magazine.com,fitbook-magazine.com#%#//scriptlet('remove-node-text', 'script', '/\(\)=>eval|html-load\.com|await eval|:window/')
-||html-load.com^$script,xmlhttprequest,domain=toptenreviews.com|guitarplayer.com|goodto.com|techlearning.com|shortlist.com|realhomes.com|nexttv.com|gardeningknowhow.com|countrylife.co.uk|tomsguide.com|fourfourtwo.com|musicradar.com|gardeningknowhow.com|techradar.com|gamesradar.com|livescience.com|windowscentral.com|pcgamer.com|tomshardware.com|space.com
+||html-load.com^$script,xmlhttprequest,domain=toptenreviews.com|guitarplayer.com|goodto.com|techlearning.com|shortlist.com|realhomes.com|nexttv.com|gardeningknowhow.com|countrylife.co.uk|tomsguide.com|fourfourtwo.com|musicradar.com|techradar.com|gamesradar.com|livescience.com|windowscentral.com|pcgamer.com|tomshardware.com|space.com|marieclaire.com|whowhatwear.com|homesandgardens.com|kiplinger.com|t3.com|decanter.com|whathifi.com|cyclingnews.com|moneyweek.com|wallpaper.com|guitarworld.com|creativebloq.com|idealhome.co.uk|cinemablend.com|loudersound.com|horseandhound.co.uk|whattowatch.com|petsradar.com|cyclingweekly.com|livingetc.com|digitalcameraworld.com|homebuilding.co.uk|marieclaire.co.uk
 toptenreviews.com,guitarplayer.com,goodto.com,techlearning.com,shortlist.com,realhomes.com,nexttv.com,musigardeningknowhow.com,countrylife.co.uk,tomsguide.com,fourfourtwo.com,musicradar.com,gardeningknowhow.com,techradar.com,gamesradar.com,livescience.com,windowscentral.com,pcgamer.com,tomshardware.com#%#//scriptlet('trusted-replace-argument', 'Element.prototype.setAttribute', '1', 'replace:/.+(error-report|new Promise|:window|&&window,|\|\|window,|void 0\]|html-load\.com[\s\S]*_onerror).+//g')
 toptenreviews.com,guitarplayer.com,goodto.com,techlearning.com,shortlist.com,realhomes.com,nexttv.com,gardeningknowhow.com,countrylife.co.uk,tomsguide.com,fourfourtwo.com,musicradar.com,gardeningknowhow.com,techradar.com,gamesradar.com,livescience.com,windowscentral.com,pcgamer.com,tomshardware.com#%#//scriptlet('remove-node-text', 'script', '/\(\)=>eval|:window,/')
 toptenreviews.com,guitarplayer.com,goodto.com,techlearning.com,shortlist.com,realhomes.com,nexttv.com,gardeningknowhow.com,countrylife.co.uk,tomsguide.com,fourfourtwo.com,musicradar.com,gardeningknowhow.com,techradar.com,gamesradar.com,livescience.com,windowscentral.com,pcgamer.com,tomshardware.com#%#//scriptlet('remove-attr', 'onerror', 'script[id][onerror]')
@@ -26233,7 +26239,7 @@ lastwordonsports.com##.lwos-incontent-ad
 /adblock.js$domain=anisnatch.top|anisnatch.to
 ||helpers.publisherdesk.com/main.js
 hk01.com#%#//scriptlet('trusted-replace-argument', 'HTMLScriptElement.prototype.setAttribute', '1', 'replace:/.*(async[\s]*\(\)[\s]*=>[\s]*\{[\s]*try[\s]*\{[\s]*(const|var)[\s]*e[\s]*=[\s]*e[\s]*=>|if[\s]*\(await eval\(|[a-z]\([a-z]\),setTimeout\(\(\(\)=>\{[a-z]\(!1\)|\(async\(\)=>[\s\S]*?\(\)=>eval\)?,.:|\(async \(\) =>[\s\S]*?\(\) => eval\)?,\n.*.:|:\(\)=>eval|;\(async\(\)=>\{\([\s\S]*?:void 0\|\|window,|;\(async\(\)=>\{\([\s\S]*?:\d&&window,|\(function\(\)\{function[\s\S]*]===undefined\)\{var[\s\S]*:-0x|\.adshield\.|;\(async\(\)=>\{[\s\S]*?,..?:(\'|")|\.join\(String\.fromCharCode.*?\(async\(\)=>\{var).*//g')
-express.co.uk,thenation.com,daily.co.jp,reverso.net,wykop.pl,echo24.de,keizai.biz,okuyami-information.com,netvasco.com.br,euronews.com,manchestereveningnews.co.uk,gamingbible.com,getnews.jp,zekamashi.net,przegladsportowy.onet.pl,nlab.itmedia.co.jp,dictionary.cambridge.org,myinstants.com,mamastar.jp,uppercutmma.com,oxfordlearnersdictionaries.com,weatherzone.com,cyclingnews.com,9gag.com,automobile-catalog.com,hb-nippon.com,worldjournal.com,nikkansports.com,robbreport.com,rollingstone.com,gloria.hr,deadline.com,vibe.com,goldderby.com,artnews.com,gearjunkie.com,urldecoder.org,base64decode.org,index.hr,willyweather.com.au,fandom.com#%#//scriptlet('remove-attr', 'onerror', 'script[id][onerror]')
+homebuilding.co.uk,petsradar.com,golfmonthly.com,horseandhound.co.uk,express.co.uk,thenation.com,daily.co.jp,reverso.net,wykop.pl,echo24.de,keizai.biz,okuyami-information.com,netvasco.com.br,euronews.com,manchestereveningnews.co.uk,gamingbible.com,getnews.jp,zekamashi.net,przegladsportowy.onet.pl,nlab.itmedia.co.jp,dictionary.cambridge.org,myinstants.com,mamastar.jp,uppercutmma.com,oxfordlearnersdictionaries.com,weatherzone.com,cyclingnews.com,9gag.com,automobile-catalog.com,hb-nippon.com,worldjournal.com,nikkansports.com,robbreport.com,rollingstone.com,gloria.hr,deadline.com,vibe.com,goldderby.com,artnews.com,gearjunkie.com,urldecoder.org,base64decode.org,index.hr,willyweather.com.au,fandom.com#%#//scriptlet('remove-attr', 'onerror', 'script[id][onerror]')
 thesavvyexplorers.com,thegoldendaily.com,hometalkpaid.com,hometalk.com,homehobbiesdaily.com,foodtalkdaily.com,rvguide.com,petguide.com,motorcycle.com,atv.com,redesigndaily.com,thesimplifydaily.com,autoguide.com#%#//scriptlet('set-constant', 'loadShield', 'noopFunc')
 xbitlabs.com#%#//scriptlet('abort-current-inline-script', 'Node.prototype.appendChild', '/-parseInt\(.*=new WebSocket\(/')
 wetter.com#%#//scriptlet('set-constant', 'wcomBlock', 'noopFunc')
@@ -26493,6 +26499,14 @@ $image,third-party,denyallow=googleapis.com,domain=vipbox1.org
 $third-party,script,domain=klto9.com|f2movies.to|hacamchicac.com|yourporngod.com|zinchanmanga.com|yaoimangaonline.com|tututweak.app|mangaraw.ai|eromanga-show.com|hentai-one.com|hentaipaw.com|nukibooks.com|paipancon.com|jgvdata.com|youtubevanced.com|pandamtl.com|mangaplus.shueisha.tv|shueisharaw.tv
 ||linksconsole.com/ad-system/
 ||misc-api.feathermc.com/*/ads/ad_units?
+thelibertydaily.com#%#//scriptlet('abort-on-property-write', 'hpi')
+thelibertydaily.com##div:has(> div[hva])
+thelibertydaily.com##.code-block-label
+||jobnib.com/run/*.js^$domain=jobnib.com
+gsmarena.com##.d-flex:has(> span.ad-c-label)
+underhentai.net$$script:contains(poz)
+underhentai.net#%#//scriptlet('remove-node-text', 'script', 'poz')
+underhentai.net##.responsive-container.skeleton
 seen.st#%#//scriptlet('prevent-addEventListener', '', 'loadStartAds')
 seen.st#%#//scriptlet('json-prune', 'ads banners extra gate smartlink')
 puregirl.tv##nav[aria-label="Sponsored links"]
@@ -27324,7 +27338,7 @@ gameguardian.net##.gg-ad-slot
 omgjav.com##div[data-region="content"] div.flex.justify-center.items-center:has(> script)
 omgjav.com##pwx-top-ad-banner
 ||zxcprime.xyz/ad-script.js
-||vidy.st/scripts/vidy.js
+||vidy.st/scripts/*.js|
 worldfree4u.associates,worldfree4u.*##.ffad-box
 minefun.io#%#//scriptlet('set-constant', '__poki_no_ads', 'true')
 standard-freeholder.com,recorder.ca,thewhig.com##.pmd-ad-container
@@ -27551,6 +27565,8 @@ tradingref.com##div[style^="display: flex; justify-content: center;"]:has(> div[
 toolspivot.com##.tp-ad-lead
 coinsimulator.online##center:has(> ins[style^="display:inline-block;"][style*="width:"][style*="height:"]:first-child + script:last-child)
 animextv.tech##.w-full > div.flex:has(> div#ad-banner-placement)
+str-cash.xyz##[id][style="position: absolute; inset: 0px; z-index: 100; cursor: pointer; pointer-events: auto;"]
+str-cash.xyz#%#//scriptlet('set-constant', 'HTMLAnchorElement.prototype.click', 'noopFunc')
 str-cash.xyz#%#//scriptlet('json-prune', 'qm wc ve cs')
 str-cash.xyz,strcsh.xyz,streamcash.to###player-wrap > #main-video ~ *
 str-cash.xyz,strcsh.xyz,streamcash.to#%#//scriptlet('json-prune', 'az gk pa pu sb sk', 'ad')
@@ -27639,8 +27655,8 @@ hentai-moon.com##.item:has(> a[rel="sponsored"])
 hentai-moon.com##ul.primary > li:has(> a[rel="sponsored"])
 orangeville.com##div[data-lpos="more-from-orangeville-com-partners"]
 ourwindsor.ca##div[data-lpos="more-from-ourwindsor-ca-partners"]
-yorkregion.com,waterloochronicle.ca,theifp.ca,simcoe.com,toronto.com,northumberlandnews.com##div[id^="primis"]
-yorkregion.com,waterloochronicle.ca,theifp.ca,simcoe.com,toronto.com,northumberlandnews.com##div[data-lpos^="more-from-"][data-lpos*="-partners"]
+bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,edition.pagesuite-professional.co.uk,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,hub.metroland.com,insidehalton.com,insideottawavalley.com,legacy.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarafallsreview.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,stcatharinesstandard.ca,theifp.ca,thepeterboroughexaminer.com,therecord.com,thespec.com,thestar.com,toronto.com,waterloochronicle.ca,wellandtribune.ca,yorkregion.com##div[id^="primis"]
+bramptonguardian.com,caledonenterprise.com,cambridgetimes.ca,durhamregion.com,edition.pagesuite-professional.co.uk,flamboroughreview.com,guelphmercury.com,hamiltonnews.com,hub.metroland.com,insidehalton.com,insideottawavalley.com,legacy.com,mississauga.com,muskokaregion.com,mykawartha.com,newhamburgindependent.ca,niagarafallsreview.ca,niagarathisweek.com,northbaynipissing.com,northumberlandnews.com,orangeville.com,ourwindsor.ca,parrysound.com,sachem.ca,simcoe.com,stcatharinesstandard.ca,theifp.ca,thepeterboroughexaminer.com,therecord.com,thespec.com,thestar.com,toronto.com,waterloochronicle.ca,wellandtribune.ca,yorkregion.com##div[data-lpos^="more-from-"][data-lpos*="-partners"]
 arcadepunks.com##a[rel="noopener nofollow sponsored"]
 fibwatch.art#%#//scriptlet('href-sanitizer', 'a[href*="&url=https://"]', '?url')
 fibwatch.art#%#//scriptlet('set-session-storage-item', 'no_ads', '1')
@@ -48702,6 +48718,7 @@ uqload.*#%#//scriptlet('abort-current-inline-script', 'Node.prototype.appendChil
 /^https:\/\/[a-z]+\.com\/embed\/[a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9]\.js\?_=/$script,match-case
 /(?:com|net)\/[a-z-]{3,10}\.html$/$subdocument,~third-party,domain=imgadult.com|imgdrive.net|imgtaxi.com
 /(?:com|net)\/[0-9a-f]{12}\.js$/$script,~third-party,domain=imgadult.com|imgdrive.net|imgtaxi.com
+thejakartapost.com##.tjp-placeholder-ads
 bleepingcomputer.com##ul#bc-home-news-main-wrap > li:has(> .bc_latest_news_text > h4 > a[rel="nofollow"]:not([href*="bleepingcomputer.com"]))
 katu.com,komonews.com##div[class*="_taboolaDeeperDive"]
 livesoccertv.com###container-md-ic
@@ -52180,17 +52197,17 @@ implbits.com#@#.banner_container
 @@||crunchyrollcdn.com^$stealth=referrer,domain=crunchyroll.com
 @@||iframe.coomeet.me^$stealth=webrtc
 @@||shutterstock.com^$stealth=useragent
-@@/\/res\/[a-z]\//$third-party,xmlhttprequest,match-case,stealth=referrer,domain=vidy.st
-@@/r6/*$third-party,xmlhttprequest,stealth=referrer,domain=vidy.st
+@@/\/res\/[a-z]\//$third-party,xmlhttprequest,match-case,stealth=referrer,domain=vidy.st|movy.sx|racz.to
+@@/r6/*$third-party,xmlhttprequest,stealth=referrer,domain=vidy.st|movy.sx|racz.to
 @@/mp4/*$media,stealth=referrer,domain=player.videasy.*|vidking.net|vidy.st
 @@/r2/cdn2/*$xmlhttprequest,third-party,stealth=referrer,domain=vidfast.vc|vidup.to
 @@/seg-*.$third-party,xmlhttprequest,stealth=referrer,domain=player.videasy.*|vidking.net|vidfast.vc
 @@||api.*/seed?mediaId=$third-party,xmlhttprequest,stealth=referrer
-@@/\/[a-z0-9]{8}\/[a-zA-Z0-9_-]{200,900}/$xmlhttprequest,third-party,match-case,stealth=referrer,domain=player.videasy.*|vidup.to|vidfast.vc|vidking.net|111movies.net|vidcore.io|vidcore.*|vidy.st
+@@/\/[a-z0-9]{8}\/[a-zA-Z0-9_-]{200,900}/$xmlhttprequest,third-party,match-case,stealth=referrer,domain=player.videasy.*|vidup.to|vidfast.vc|vidking.net|111movies.net|vidcore.io|vidcore.*|vidy.st|movy.sx|racz.to
 @@/sources?title=*&mediaType=$third-party,xmlhttprequest,stealth=referrer
 @@/*/*=|$third-party,xmlhttprequest,media,stealth=referrer,domain=player.videasy.*|vidking.net
-@@.m3u8$third-party,xmlhttprequest,stealth=referrer,domain=player.videasy.*|vidfast.vc|vidking.net|vidup.to|movy.sx|vidcore.io|vidcore.*|vidy.st
-@@q=$xmlhttprequest,stealth=referrer,domain=player.videasy.*|vidup.to|vidfast.vc|vidking.net|movy.sx
+@@.m3u8$third-party,xmlhttprequest,stealth=referrer,domain=player.videasy.*|vidfast.vc|vidking.net|vidup.to|movy.sx|vidcore.io|vidcore.*|vidy.st|racz.to
+@@q=$xmlhttprequest,stealth=referrer,domain=player.videasy.*|vidup.to|vidfast.vc|vidking.net|movy.sx|racz.to
 @@||setplay.shop/player/$subdocument,stealth=referrer,domain=hdfilmcehennemi.now
 @@||papagan.shop^$xmlhttprequest,stealth=referrer,domain=setplay.shop
 @@||twincdn.com/videos/$media,stealth=referrer,domain=pornmike.com
@@ -69465,16 +69482,18 @@ browsershots.org#@#.advert_area
 ||alipromo.com^
 ||alitems.com^
 ||atdmt.com^
-||boiteuangtitbits.cyou^
 ||buyeasy.by^
+||c0a2319282.com^
 ||demand.supply^$script
+||dfifgtileuypv.com^
+||efbkuemaoscnc.space^
 ||fl.corniercuffed.qpon^
+||flkvunhdcfyng.website^
 ||fwmrm.net^
 ||googletagservices.com^
 ||hazicu.hothomefuck.com^
+||hktzogllluaqm.space^
 ||imasdk.googleapis.com^
-||izdqjwkgioinb.site^
-||juihmbpgedcxr.site^
 ||kqzyfj.com^
 ||loadercdn.com^
 ||macro.adnami.io^
@@ -69482,15 +69501,15 @@ browsershots.org#@#.advert_area
 ||ntv.io^
 ||ojrq.net^
 ||paid.outbrain.com^
-||pciykygquroef.site^
 ||record.betzillopartners.com^
 ||record.thepokiespartners.com^
 ||redirectingat.com^
 ||rubiconproject.com^
+||tbzglmnqsyrqd.website^
 ||totaladblock.com^
 ||videoplaza.tv^
 ||wpnrtnmrewunrtok.xyz^
-||zwbodmccixhnx.space^
+||xt4qvilkevo2u5h3m6.rest^
 ||0i0i0i0.com^$document
 ||1asb.com^$document
 ||2bestoffer.com^$document
@@ -70295,6 +70314,7 @@ browsershots.org#@#.advert_area
 ||adversal.com^$third-party
 ||adverticum.net^$third-party
 ||advertise.com^$third-party
+||advertise.sh^$third-party
 ||advertisespace.com^$third-party
 ||advertising365.com^$third-party
 ||advertnative.com^$third-party
@@ -70555,6 +70575,7 @@ browsershots.org#@#.advert_area
 ||contextuads.com^$third-party
 ||cookpad-ads.com^$third-party
 ||coolerads.com^$third-party
+||coreads.net^$third-party
 ||coull.com^$third-party
 ||cpaclickz.com^$third-party
 ||cpagrip.com^$third-party
@@ -72313,7 +72334,6 @@ browsershots.org#@#.advert_area
 ||hqtrk.com^$popup
 ||hrtye.com^$popup
 ||hrtyh.com^$popup
-||html-load.com^$popup
 ||htmonster.com^$popup
 ||hue2n.com^$popup
 ||hue4c.com^$popup
@@ -74195,6 +74215,7 @@ browsershots.org#@#.advert_area
 ||cdn.makemula.ai/js/mula.js
 ||cdn.neighbourly.co.nz/widget/$subdocument
 ||cdn.speakup.ai/cookie-sync.js
+||cdn.tds.bid^
 ||cdn.thrad.ai^
 ||cdn.vaughnsoft.net/abvs/
 ||cdn.viously.com/js/sdk/boot.js$domain=~aufeminin.com|~futura-sciences.com|~gamekult.com|~gbnews.com|~jeanmarcmorandini.com|~lesnumeriques.com|~marmiton.org|~melty.fr|~nextplz.fr|~the-race.com
@@ -74331,6 +74352,7 @@ browsershots.org#@#.advert_area
 ||infibeam.com/affiliate/
 ||inrdeals.com^$third-party
 ||instant-gaming.com/affgames/
+||instruments.tds.bid^
 ||ivisa.com/widgets/*utm_medium=affiliate$subdocument,third-party
 ||j.bids.ws^
 ||jam.hearstapps.com/js/renderer.js
@@ -74395,6 +74417,7 @@ browsershots.org#@#.advert_area
 ||onnetwork.tv/widget/
 ||onrender.com/api/ads/
 ||ooproxy.azurewebsites.net^$xmlhttprequest,domain=imasdk.googleapis.com
+||openrtb.tds.bid^
 ||opti-digital.com/js/presync.html
 ||orangebuddies.nl/image/banners/
 ||outbrainimg.com/transform/$media,third-party
@@ -75020,6 +75043,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||api.production.k8s.y3o.tv/nevarro/video-ads/$domain=yallo.tv
 ||api.thefinancialexpress.com.bd/api/ads/
 ||apkcube.com/loader.js
+||apkcube.com/vxcobygygr.js
 ||app.mps.vsnt.net/fetch/ext/load-rottentomatoes-web.js$domain=rottentomatoes.com
 ||appteka.store/api/banners?
 ||aps.dz/en/_next/*banner$image
@@ -76312,6 +76336,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||sexvid.pro/knxx/
 ||sexvid.pro/rrt/
 ||sexvid.xxx/ghjk/
+||sexvid.xxx/orca/
 ||simpcity.network/smp/
 ||simply-hentai.com/prod/
 ||sleazyneasy.com/contents/images-banners/
@@ -82853,6 +82878,7 @@ tftactics.gg##.wrapper-lb1
 cyberscore.live##.wrapper-partner-rb
 thatprivacyguy.com##.ws-slotb
 webtoolhub.com##.wth_zad_text
+wikiwand.com##.ww-ad-space
 forums.ventoy.net##.wwads-cn
 wwfoldschool.com##.wwfol-entity-placement
 waterfordwhispersnews.com##.wwn-ad-unit
@@ -82913,7 +82939,7 @@ browardpalmbeach.com,dallasobserver.com,miaminewtimes.com,phoenixnewtimes.com,we
 gab.com##[aria-label*="Sponsored:"]
 stremio-addons.net##[aria-label*="sponsored"]
 issuu.com##[aria-label="Advert"]
-thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
+sbs.com.au,thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
 alternativeto.net##[aria-label="Official partner"]
 foodlion.com##[aria-label="Sponsored Ad"]
 wsj.com##[aria-label="Sponsored Offers"]
@@ -83696,7 +83722,7 @@ kitguru.net##a[id^="href-ad-"]
 home-barista.com,washingtontimes.com##a[onclick]
 zeroupload.com##a[onclick][href^="javascript"]
 dailytruthreport.com##a[onclick^="javascript:window.open('https://bit.ly/"]
-simpleflying.com##a[rel*="sponsored"]
+controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 amishamerica.com##a[rel="nofollow"] > img
 gab.com##a[rel="noopener"][target="_blank"][href^="https://grow.gab.com/go/"]
 downforeveryoneorjustme.com,eupersonalfinance.eu,useragents.me##a[rel="sponsored"]
@@ -83767,6 +83793,7 @@ tribuna.com##div[class$="_ads-container"]
 azuremagazine.com##div[class$="azoa"]
 abcnews4.com,wach.com##div[class*="MidArticleAdUnit_"]
 wsj.com##div[class*="WSJTheme--adWrapper"]
+wionews.com##div[class*="_adsBlock"]
 pcgamer.com,techcrunch.com,tomsguide.com,tomshardware.com##div[class*="ad-unit"]
 aajtakcampus.in##div[class*="ads_ads_container__"]
 dallasnews.com##div[class*="features-ads"]
@@ -84407,6 +84434,7 @@ deliveroo.*##li[class*="_cell-full-width"]:has(h3):not(:has(a[href], [data-testi
 deliveroo.*##li[class^="HomeFeedGrid"]:has([data-testid="sponsored-tag"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="label"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="sponsored-tag-label"])
+instacart.*##li[data-index]:has(> div[data-item-card] pv-tag)
 leroymerlin.*##li[data-product-list-id*="sponsored"]
 walmart.*##section[data-dca-type="module"]:has(img[src^="https://i5.walmartimages.ca/dfw/8822aef6-854b/k2-_cb5cd2e8-b2ce-4ab7-b954-e86bea1e7648.v1.jpg"])
 etherscan.io###ContentPlaceHolder1_maintable > .card > .row:has(a[href="/contactusadvertise"])
@@ -87894,7 +87922,7 @@ gamcore.com##li.d-md-block > a[rel]
 @@||adsninja.ca^$stylesheet,xmlhttprequest,domain=androidpolice.com|babygaga.com|backyardboss.net|carbuzz.com|cbr.com|collider.com|dualshockers.com|footballfancast.com|footballleagueworld.co.uk|gamerant.com|givemesport.com|hardcoregamer.com|hotcars.com|howtogeek.com|makeuseof.com|moms.com|movieweb.com|pocket-lint.com|pocketnow.com|screenrant.com|simpleflying.com|thegamer.com|therichest.com|thesportster.com|thethings.com|thetravel.com|topspeed.com|xda-developers.com
 @@||googleads.g.doubleclick.net/ads/controlcookies/getcookies$domain=adssettings.google.com
 @@||googleads.g.doubleclick.net/ads/preferences/$domain=googleads.g.doubleclick.net
-@@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$domain=247sports.com|4029tv.com|bet.com|bloomberg.co.jp|bloomberg.com|cbc.ca|cbssports.com|cc.com|digi24.ro|gbnews.com|history.com|kcci.com|kcra.com|kmbc.com|koat.com|koco.com|ksbw.com|mynbc5.com|paramountplus.com|s.yimg.jp|sbs.com.au|sonyliv.com|tv.rakuten.co.jp|vk.sportsbull.jp|wapt.com|watchcharge.com|wbaltv.com|wcvb.com|wdsu.com|wesh.com|wgal.com|wisn.com|wjcl.com|wlky.com|wlwt.com|wmtw.com|wmur.com|worldsurfleague.com|wpbf.com|wtae.com|wvtm13.com|wxii12.com|wyff4.com
+@@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$domain=247sports.com|4029tv.com|bet.com|bloomberg.co.jp|cbc.ca|cbssports.com|cc.com|digi24.ro|gbnews.com|history.com|kcci.com|kcra.com|kmbc.com|koat.com|koco.com|ksbw.com|mynbc5.com|paramountplus.com|s.yimg.jp|sbs.com.au|sonyliv.com|tv.rakuten.co.jp|vk.sportsbull.jp|wapt.com|watchcharge.com|wbaltv.com|wcvb.com|wdsu.com|wesh.com|wgal.com|wisn.com|wjcl.com|wlky.com|wlwt.com|wmtw.com|wmur.com|worldsurfleague.com|wpbf.com|wtae.com|wvtm13.com|wxii12.com|wyff4.com
 @@||pubads.g.doubleclick.net/ondemand/hls/$domain=history.com
 @@||imasdk.googleapis.com/js/core/bridge*.html$subdocument,domain=~airtelxstream.in|~danet.vn|~einthusan.tv|~sonyliv.com|~spotify.com
 @@||imasdk.googleapis.com/pal/sdkloader/pal.js$domain=pluto.tv|stirr.com|tunein.com
@@ -88460,6 +88488,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||rsras.cdn-fileserver.com^
 ||rsra-ph.cdn-fileserver.com^
 ||rsras-ph.cdn-fileserver.com^
+||telemetrydeck.com^$third-party
 ||anonymised.io^$third-party
 ||api.amplitude.com^
 ||trueprofit.io^$third-party
@@ -498174,6 +498203,9 @@ mexc.com#%#//scriptlet('set-local-storage-item', '_yjsu_yjad', '$remove$')
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.device_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
+||api.cian.ru/browser-telemetry/v*/send-log/
+||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
@@ -505774,6 +505806,7 @@ d4?appid*type*
 !### Temporary ###
 @@||st-*.dynamicyield.com/st*&inHead=true&id=*&jsession=*scriptVersion=*&noConsent=
 !#################
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
 nbcsports.com#%#//scriptlet('set-constant', 'mParticle.Identity.getCurrentUser', 'noopFunc')
 @@||jssdkcdns.mparticle.com/js/*/mparticle.js$domain=nbcsports.com
@@ -513759,6 +513792,7 @@ cornhub.army#%#//scriptlet('trusted-click-element', 'dialog a[role="button"][dat
 ||cookietrace.webequalty.com^$domain=sabancivakfi.org
 sabancivakfi.org###ez-banner[role="banner"]
 military24.pl,softimi.pl,yarnpower.pl,baumgart-kaffee.pl,decorlabs.pl,werbus.pl,xeromania.pl,dzielnicazdrowia.pl,sklepy-cynamonowe.eu,elektronar.pl,granitnaturalny.pl,alphastore.pl,latamfpv.pl,krugermatz.com,patandrub.eu,sklepkoszykarski.pl,dayabeauty.pl,najlepszyfiltr.pl,wildleather.pl,sklep.szymkowiak-karcher.pl,coolmarket.pl,sklep.hmmcleaning.pl,biogo.pl,sklep-marinelab.pl,rarecraft.pl,kaweo.pl,yummo.pl,candy-shop.pl,slodyczowo.pl,friser.pl,sklep.cryptotech.com.pl,jupiter.com.pl,sklep.bacowkatowary.pl,higienamed.pl,voiceshop.pl,superrower.pl##.consents
+||amatulli.de/theme/*/js/arv-consent-tool/
 pchocasi.com.tr###pch-consent
 riksbank.se##.js-site-cookie
 gommebusiness.it##.sm\:px-6.z-50.bg-white.border-t
@@ -514368,6 +514402,7 @@ bunq.com##div[aria-labelledby^="modal-cookies-dialog-heading-"]
 isratrip.net###it-consent
 petri.com###enlivy-kit-preferences
 schwebebad-dresden.de###privacyBackground
+jacob.de#%#//scriptlet('trusted-click-element', '#dr_cookie_banner_container div.cc-compliance > a.cc-deny', '', '2000')
 netz-noe.at,world4you.com#%#//scriptlet('trusted-click-element', '#dr_cookie_banner_container div.cc-compliance > a.cc-deny')
 orthopaedische-praxis-krauss.de,correioscelular.com.br,rezzil.com,cleanlabelproject.org###cookiez-banner
 egrz.ru##app-policy-panel
@@ -516909,6 +516944,7 @@ onlinepenztarca.hu#%#//scriptlet('set-local-storage-item', 'felhasznalo_cookie_p
 tp.edu.sg##.cmp-t-and-c-cookie-bar
 ||portopia.co.jp/script/region/common/js.cookie.js
 sintra.ai#%#//scriptlet('trusted-click-element', 'div[aria-label="Cookie Consent Prompt"] button[data-tid="banner-decline"]')
+chatgpt.com###cookie-consent
 chatgpt.com#%#//scriptlet('set-cookie-reload', 'oai_consent_personalization', 'false')
 chatgpt.com#%#//scriptlet('set-cookie', 'oai-allow-ne', 'false')
 chatgpt.com#%#//scriptlet('set-cookie', 'oai_consent_analytics', 'false')
@@ -517790,7 +517826,7 @@ etsy.com##.wt-alert--success-02.wt-alert--fixed-bottom
 theprotocol.it###__next > div > div > div:has(> aside[data-test="section-cookieModal"])
 linkedin.com##.google-one-tap__module > div.relative:has(> p > a[href="/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy"])
 bookings.hermesairports.com##.cookie-settings-float
-lockobank.ru,drm.cloud,cercojobs.it##div[class^="Cookies"]
+astrahovanie.ru,lockobank.ru,drm.cloud,cercojobs.it##div[class^="Cookies"]
 mobility.ch##.c-modal--cookie
 nch.com.au,nchsoftware.com###ckndiv
 osu.cz###souhlas
@@ -518306,7 +518342,7 @@ peak11.com,cataloagedeoferte.ro,app.zasta.de,tester.userbrain.com,maximumuniq.co
 melee.gg#%#//scriptlet('set-cookie-reload', 'CookieConsent', 'true')
 pethelpful.com##.m-in-content-recommendation
 track.amazon.*###recipient-app > section > div[class]:has(> button#accept-button)
-music.amazon.*###banner:has(> div[class]:only-child > #bannerFooter [aria-label*="ookie"])
+music.amazon.*##div[style^="position: fixed"][style*="bottom: 0px"]:has(button[aria-label="Accept cookies"])
 onb.ac.at#$#.fcc-cookie-modal { position: absolute !important; left: -3000px !important; }
 onb.ac.at#%#//scriptlet('set-cookie', 'cookie_ytvideo', '1')
 statistik-berlin-brandenburg.de##.afs-cookie-banner
@@ -522177,7 +522213,7 @@ kaartje2go.de#$?#body > div.modal-portal:has(> div.consentmodal) { display: none
 kaartje2go.de#$#body { position: static!important; }
 investimenti.bnpparibas.it#$#body { overflow: auto !important; padding-right: 0 !important; }
 investimenti.bnpparibas.it#$#.siteDisclaimer { display: none !important; }
-misspompadour.de###mp-app-cookie-banner
+misspompadour.com,misspompadour.de###mp-app-cookie-banner
 premierinn.com#$#.pi-cookie-policy-modal { display: none !important; }
 premierinn.com#$#body { overflow: auto !important; }
 cadenas.co.jp##.cookie-consent-flyout
@@ -531025,6 +531061,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo.pl,r360.eu,centrumwyobrazni.pl#$#main { filter: none !important; pointer-events: auto!important; }
 poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo.pl,r360.eu,centrumwyobrazni.pl#$#header { filter: none !important; pointer-events: auto!important; }
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
+jacob.de#@#.cc-banner
+jacob.de#@#.cookie-popup-overlay
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=nordbayern.de
 @@||consent.cookiebot.com/uc.js$domain=stib-mivb.be
 shoop.de#@#accept-cookies-banner
@@ -533522,6 +533560,7 @@ correosexpress.com#@#.cookie-wrapper
 pepper.pl#@#.cookies-message
 @@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
 @@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
+||sdk.privacy-center.org/sdk/*/modern/sdk.*.js$domain=filmweb.pl,important
 ||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl,important
 @@||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl
 @@||cdn.civiccomputing.com/*/cookieControl-*.min.js$domain=videogameschronicle.com
@@ -534338,6 +534377,8 @@ telepolis.de#@#.ad-unit:not(.textads)
 telepolis.de#@#.ad
 !#safari_cb_affinity
 armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwesterndaily.com.au,crookwellgazette.com.au,dailyadvertiser.com.au,dailyliberal.com.au,examiner.com.au,illawarramercury.com.au,newcastleherald.com.au,portnews.com.au,thecourier.com.au,thesenior.com.au#%#//scriptlet('set-cookie', 'dismissCheck', '1')
+@@||yandex.ru/ads/system/context.js$domain=appbank.pw
+appbank.pw#%#//scriptlet('abort-current-inline-script', 'appbankAdLoaderFailed')
 sports4u.st##.pnote
 moanatv.live###root > aside[class^="fixed z-[150] left-4 right-4"]
 way2movies.vip#%#//scriptlet('set-session-storage-item', 'w2m-adblock-notice-shown', '1')
@@ -542084,7 +542125,7 @@ mainichi.jp###pi-pc-all-footerfix
 mainichi.jp##div[id^="pi-"][id$="-article-slidein"]
 mainichi.jp###pi-sp-all-popup
 bild.de##.inactivity-layer
-bild.de##.inactivity
+petbook.de,techbook.de,fitbook.de,myhomebook.de,bild.de##.inactivity
 bild.de#$#body > .cover { display: none !important; }
 bild.de#$#.no-scroll { overflow: visible !important; }
 kirche-und-leben.de##.test-paywall-overlay
@@ -546264,6 +546305,13 @@ ozgurkocaeli.com.tr,turkuazgazetesi.net,yenialanya.com,mansetaydin.com,seskocael
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#html > body.tp-modal-open { overflow: auto !important; }
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#div[class="tp-modal"][style^="z-index: 3000"] { display: none !important; }
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#div[class="tp-modal"][style^="z-index: 3000"] ~ div.tp-backdrop { display: none !important; }
+jacob.de#$#.js-pseudo-modal { display: none !important; }
+jacob.de#$#.modal-backdrop { display: none !important; }
+jacob.de#$#body { overflow: auto !important; }
+thejakartapost.com##.tjp-preferred-source-btn
+comss.ru###gsrc
+livingetc.com,petsradar.com,whattowatch.com,horseandhound.co.uk,idealhome.co.uk,wallpaper.com,cyclingnews.com,whathifi.com,decanter.com,t3.com,homesandgardens.com,countrylife.co.uk,gardeningknowhow.com,nexttv.com,realhomes.com,shortlist.com,goodto.com##.exit-intent
+sud.ua##.b-news-text > p:has(> span > a[href="https://telegram.me/sudua"])
 jpsk.jp##.button.type7.small
 jpsk.jp##.preferences
 s.minkabu.jp###contents > div.flex:has(> a[href^="https://www.google.com/preferences/source?q="])
@@ -546296,7 +546344,7 @@ coastandfell.co.uk###gatsby-focus-wrapper > div.fixed.bottom-4:has(> div.relativ
 coastandfell.co.uk##main > section.bg-cf-green-dark:has(> div[class] form[name="newsletter"])
 news.tv-asahi.co.jp##.btn-google-preferred-sources
 nsp.ru##.social-buttons-footer
-quifinanza.it,jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
+autoblog.com,quifinanza.it,jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
 stadt-bremerhaven.de##.caschy-hinweis
 britannica.com##.js-preferred-source-button
 forbesjapan.com##.preferred-sources-cta
@@ -546822,7 +546870,6 @@ pravda.com.ua###articles-container > div.article_news_list:has(> section[id^="ra
 meduza.io##.GeneralMaterial-module-article > p[class^="SimpleBlock-module_"]:has(> a[href="https://www.instagram.com/meduzapro/"])
 def-shop.com##.asf-app-newsletter
 trafficnews.jp###banner-box
-tvtechnology.com###newsletter-slice
 tvtechnology.com###utilitybar__button--newsletter
 emmikochteinfach.de##.header__subscribe
 emmikochteinfach.de##section:has(> div.container a[href="https://emmikochteinfach.de/anmeldung/"])
@@ -547272,7 +547319,7 @@ benuveny.hu##[class*="footer__newsletter"]
 ren.tv#%#//scriptlet('set-cookie', 'ren-max-messenger', '1')
 proshop.dk##.site-footer-newsletterContainer
 news.hada.io##.referrer-subscribe-banner
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports66.xyz##.floating-telegram
 discovery.com##.followus
 petersenshunting.com##.lity
 petersenshunting.com##.is-newsletter
@@ -549853,6 +549900,7 @@ redgol.cl##.whatsapp-link
 abc.es###sectionCintilloABC
 vtomske.ru##.container-md:has(> div.mb-20 > div.material-follow-us)
 petbook.de,techbook.de,fitbook.de,myhomebook.de###la-paperboy-widget
+petbook.de,techbook.de,fitbook.de,myhomebook.de##.fig--embed:has(> .embed:only-child > .embed__wrapper:only-child > iframe[src^="https://resources-production.la.welt.de/la-paperboy-widget/"]:only-child)
 wellandgood.com##.emailSignup-borderRadius
 pbs.org##.subscribe__form-wrapper
 pbs.org#%#//scriptlet('set-cookie', 'popupIsClosed', '1')
@@ -551946,7 +551994,7 @@ technologynetworks.com##.base_subscribe_footer
 price.ua##.media-subscription-block
 uazmi.net##.button-banner
 forum.golem.de,wirtualnemedia.pl,gizmodo.com.au,kotaku.com.au,lifehacker.com.au,aeroxplorer.com,fitforfun.de##.subscribe-newsletter
-coachweb.com,fourfourtwo.com,tomshardware.com,marieclaire.com,windowscentral.com,androidcentral.com,imore.com###newsletter-slice
+tvtechnology.com,homebuilding.co.uk,petsradar.com,countrylife.co.uk,coachweb.com,fourfourtwo.com,tomshardware.com,marieclaire.com,windowscentral.com,androidcentral.com,imore.com###newsletter-slice
 playground.ru##.float-teaser
 newsroom.paypal-corp.com##.wd_yellow-background.mt-3
 babylonbee.com#?#.my-3 > div.bg-gray-50:has(> div.rounded-lg > div.w-full > form[action="/newsletter"])
@@ -557301,6 +557349,9 @@ buttondown.email#@##subscribe-form
 ##head[prefix~="medium-com:"] ~ body .js-openInAppButton
 ##head[prefix~="medium-com:"] ~ body .js-postActionsBarContent > .js-readNextInteractions
 rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepeti.com,rabota.by,temp-mail.org,ortobom.com.br,dicionarioinformal.com.br,5-fifth.com,news.sky.com,chat.babel.com,getwordly.com,school-turnup.com,naked-science.ru,vod.tvp.pl,tvn24.pl,m.lamoda.ru,lkfl2.nalog.ru,kocailem.com,dartworld.shopgate.com,m.alles10euro.de,dodopizza.ru,allo.ua,tempo.co,beymen.com,tvnmeteo.tvn24.pl,outsidetv.com,golfchannel.com,sportsnet.ca,euronews.com,pkobp.pl,tesco.hu,prima.hu,immobilienscout24.de,lcwaikiki.com,m.sigrun-woehr.com,transfermarkt.de,fragfinn.de,hh.ru,eraffe24.de,infranken.de,m.computeruniverse.net,m.emp.de,meduza.io##body .smartbanner
+translate.yandex.ru###downloadAppBanner
+boxcard.jp##.blog-app-promo
+boxcard.jp###dynamic-app-store-link
 ksta.de##div[aria-label="App promo banner"]
 cinemaos.*#%#//scriptlet('set-local-storage-item', 'cinemaos:app-downloads-dismissed', '1')
 rts.rs##.footer-download
@@ -563909,6 +563960,11 @@ hd.kinopoisk.ru#%#//scriptlet('trusted-click-element', 'body.body div.ReactModal
 www.kinopoisk.ru#$#header[class][style*="--header-height:150px"] > div > img { display: none !important; }
 www.kinopoisk.ru#$#header[class][style*="--header-height:150px"] > div.header-navigation { margin-top: 0 !important; }
 www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-footer-promotion.subscription-title"])
+cian.ru##ul[class*="newbuilding-recommendations"] > li:has(> div > div[data-testid="NewbuildingBanner"])
+cian.ru##button[data-testid="PurchaseGiftRecommendation"]
+gamemakers.jp##a.banner:not([href^="https://hr.geeq.co.jp/"]):not([href^="https://www.amazon.co.jp/"])
+gamemakers.jp##.l-home-hero-markee
+gamemakers.jp##.l-home-article-banner
 pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"])
 pikabu.ru##.feed-games-carousel
 pikabu.ru##.stories-feed__container > div[data-v-app]
@@ -575695,6 +575751,7 @@ cornhub.army#%#//scriptlet('trusted-click-element', 'dialog a[role="button"][dat
 ||cookietrace.webequalty.com^$domain=sabancivakfi.org
 sabancivakfi.org###ez-banner[role="banner"]
 military24.pl,softimi.pl,yarnpower.pl,baumgart-kaffee.pl,decorlabs.pl,werbus.pl,xeromania.pl,dzielnicazdrowia.pl,sklepy-cynamonowe.eu,elektronar.pl,granitnaturalny.pl,alphastore.pl,latamfpv.pl,krugermatz.com,patandrub.eu,sklepkoszykarski.pl,dayabeauty.pl,najlepszyfiltr.pl,wildleather.pl,sklep.szymkowiak-karcher.pl,coolmarket.pl,sklep.hmmcleaning.pl,biogo.pl,sklep-marinelab.pl,rarecraft.pl,kaweo.pl,yummo.pl,candy-shop.pl,slodyczowo.pl,friser.pl,sklep.cryptotech.com.pl,jupiter.com.pl,sklep.bacowkatowary.pl,higienamed.pl,voiceshop.pl,superrower.pl##.consents
+||amatulli.de/theme/*/js/arv-consent-tool/
 pchocasi.com.tr###pch-consent
 riksbank.se##.js-site-cookie
 gommebusiness.it##.sm\:px-6.z-50.bg-white.border-t
@@ -576304,6 +576361,7 @@ bunq.com##div[aria-labelledby^="modal-cookies-dialog-heading-"]
 isratrip.net###it-consent
 petri.com###enlivy-kit-preferences
 schwebebad-dresden.de###privacyBackground
+jacob.de#%#//scriptlet('trusted-click-element', '#dr_cookie_banner_container div.cc-compliance > a.cc-deny', '', '2000')
 netz-noe.at,world4you.com#%#//scriptlet('trusted-click-element', '#dr_cookie_banner_container div.cc-compliance > a.cc-deny')
 orthopaedische-praxis-krauss.de,correioscelular.com.br,rezzil.com,cleanlabelproject.org###cookiez-banner
 egrz.ru##app-policy-panel
@@ -578845,6 +578903,7 @@ onlinepenztarca.hu#%#//scriptlet('set-local-storage-item', 'felhasznalo_cookie_p
 tp.edu.sg##.cmp-t-and-c-cookie-bar
 ||portopia.co.jp/script/region/common/js.cookie.js
 sintra.ai#%#//scriptlet('trusted-click-element', 'div[aria-label="Cookie Consent Prompt"] button[data-tid="banner-decline"]')
+chatgpt.com###cookie-consent
 chatgpt.com#%#//scriptlet('set-cookie-reload', 'oai_consent_personalization', 'false')
 chatgpt.com#%#//scriptlet('set-cookie', 'oai-allow-ne', 'false')
 chatgpt.com#%#//scriptlet('set-cookie', 'oai_consent_analytics', 'false')
@@ -579726,7 +579785,7 @@ etsy.com##.wt-alert--success-02.wt-alert--fixed-bottom
 theprotocol.it###__next > div > div > div:has(> aside[data-test="section-cookieModal"])
 linkedin.com##.google-one-tap__module > div.relative:has(> p > a[href="/legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy"])
 bookings.hermesairports.com##.cookie-settings-float
-lockobank.ru,drm.cloud,cercojobs.it##div[class^="Cookies"]
+astrahovanie.ru,lockobank.ru,drm.cloud,cercojobs.it##div[class^="Cookies"]
 mobility.ch##.c-modal--cookie
 nch.com.au,nchsoftware.com###ckndiv
 osu.cz###souhlas
@@ -580242,7 +580301,7 @@ peak11.com,cataloagedeoferte.ro,app.zasta.de,tester.userbrain.com,maximumuniq.co
 melee.gg#%#//scriptlet('set-cookie-reload', 'CookieConsent', 'true')
 pethelpful.com##.m-in-content-recommendation
 track.amazon.*###recipient-app > section > div[class]:has(> button#accept-button)
-music.amazon.*###banner:has(> div[class]:only-child > #bannerFooter [aria-label*="ookie"])
+music.amazon.*##div[style^="position: fixed"][style*="bottom: 0px"]:has(button[aria-label="Accept cookies"])
 onb.ac.at#$#.fcc-cookie-modal { position: absolute !important; left: -3000px !important; }
 onb.ac.at#%#//scriptlet('set-cookie', 'cookie_ytvideo', '1')
 statistik-berlin-brandenburg.de##.afs-cookie-banner
@@ -584113,7 +584172,7 @@ kaartje2go.de#$?#body > div.modal-portal:has(> div.consentmodal) { display: none
 kaartje2go.de#$#body { position: static!important; }
 investimenti.bnpparibas.it#$#body { overflow: auto !important; padding-right: 0 !important; }
 investimenti.bnpparibas.it#$#.siteDisclaimer { display: none !important; }
-misspompadour.de###mp-app-cookie-banner
+misspompadour.com,misspompadour.de###mp-app-cookie-banner
 premierinn.com#$#.pi-cookie-policy-modal { display: none !important; }
 premierinn.com#$#body { overflow: auto !important; }
 cadenas.co.jp##.cookie-consent-flyout
@@ -592961,6 +593020,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo.pl,r360.eu,centrumwyobrazni.pl#$#main { filter: none !important; pointer-events: auto!important; }
 poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo.pl,r360.eu,centrumwyobrazni.pl#$#header { filter: none !important; pointer-events: auto!important; }
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
+jacob.de#@#.cc-banner
+jacob.de#@#.cookie-popup-overlay
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=nordbayern.de
 @@||consent.cookiebot.com/uc.js$domain=stib-mivb.be
 shoop.de#@#accept-cookies-banner
@@ -595458,6 +595519,7 @@ correosexpress.com#@#.cookie-wrapper
 pepper.pl#@#.cookies-message
 @@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
 @@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
+||sdk.privacy-center.org/sdk/*/modern/sdk.*.js$domain=filmweb.pl,important
 ||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl,important
 @@||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl
 @@||cdn.civiccomputing.com/*/cookieControl-*.min.js$domain=videogameschronicle.com
@@ -596274,6 +596336,8 @@ telepolis.de#@#.ad-unit:not(.textads)
 telepolis.de#@#.ad
 !#safari_cb_affinity
 armidaleexpress.com.au,bendigoadvertiser.com.au,canberratimes.com.au,centralwesterndaily.com.au,crookwellgazette.com.au,dailyadvertiser.com.au,dailyliberal.com.au,examiner.com.au,illawarramercury.com.au,newcastleherald.com.au,portnews.com.au,thecourier.com.au,thesenior.com.au#%#//scriptlet('set-cookie', 'dismissCheck', '1')
+@@||yandex.ru/ads/system/context.js$domain=appbank.pw
+appbank.pw#%#//scriptlet('abort-current-inline-script', 'appbankAdLoaderFailed')
 sports4u.st##.pnote
 moanatv.live###root > aside[class^="fixed z-[150] left-4 right-4"]
 way2movies.vip#%#//scriptlet('set-session-storage-item', 'w2m-adblock-notice-shown', '1')
@@ -604020,7 +604084,7 @@ mainichi.jp###pi-pc-all-footerfix
 mainichi.jp##div[id^="pi-"][id$="-article-slidein"]
 mainichi.jp###pi-sp-all-popup
 bild.de##.inactivity-layer
-bild.de##.inactivity
+petbook.de,techbook.de,fitbook.de,myhomebook.de,bild.de##.inactivity
 bild.de#$#body > .cover { display: none !important; }
 bild.de#$#.no-scroll { overflow: visible !important; }
 kirche-und-leben.de##.test-paywall-overlay
@@ -608200,6 +608264,13 @@ ozgurkocaeli.com.tr,turkuazgazetesi.net,yenialanya.com,mansetaydin.com,seskocael
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#html > body.tp-modal-open { overflow: auto !important; }
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#div[class="tp-modal"][style^="z-index: 3000"] { display: none !important; }
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il#$#div[class="tp-modal"][style^="z-index: 3000"] ~ div.tp-backdrop { display: none !important; }
+jacob.de#$#.js-pseudo-modal { display: none !important; }
+jacob.de#$#.modal-backdrop { display: none !important; }
+jacob.de#$#body { overflow: auto !important; }
+thejakartapost.com##.tjp-preferred-source-btn
+comss.ru###gsrc
+livingetc.com,petsradar.com,whattowatch.com,horseandhound.co.uk,idealhome.co.uk,wallpaper.com,cyclingnews.com,whathifi.com,decanter.com,t3.com,homesandgardens.com,countrylife.co.uk,gardeningknowhow.com,nexttv.com,realhomes.com,shortlist.com,goodto.com##.exit-intent
+sud.ua##.b-news-text > p:has(> span > a[href="https://telegram.me/sudua"])
 jpsk.jp##.button.type7.small
 jpsk.jp##.preferences
 s.minkabu.jp###contents > div.flex:has(> a[href^="https://www.google.com/preferences/source?q="])
@@ -608232,7 +608303,7 @@ coastandfell.co.uk###gatsby-focus-wrapper > div.fixed.bottom-4:has(> div.relativ
 coastandfell.co.uk##main > section.bg-cf-green-dark:has(> div[class] form[name="newsletter"])
 news.tv-asahi.co.jp##.btn-google-preferred-sources
 nsp.ru##.social-buttons-footer
-quifinanza.it,jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
+autoblog.com,quifinanza.it,jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
 stadt-bremerhaven.de##.caschy-hinweis
 britannica.com##.js-preferred-source-button
 forbesjapan.com##.preferred-sources-cta
@@ -608758,7 +608829,6 @@ pravda.com.ua###articles-container > div.article_news_list:has(> section[id^="ra
 meduza.io##.GeneralMaterial-module-article > p[class^="SimpleBlock-module_"]:has(> a[href="https://www.instagram.com/meduzapro/"])
 def-shop.com##.asf-app-newsletter
 trafficnews.jp###banner-box
-tvtechnology.com###newsletter-slice
 tvtechnology.com###utilitybar__button--newsletter
 emmikochteinfach.de##.header__subscribe
 emmikochteinfach.de##section:has(> div.container a[href="https://emmikochteinfach.de/anmeldung/"])
@@ -609208,7 +609278,7 @@ benuveny.hu##[class*="footer__newsletter"]
 ren.tv#%#//scriptlet('set-cookie', 'ren-max-messenger', '1')
 proshop.dk##.site-footer-newsletterContainer
 news.hada.io##.referrer-subscribe-banner
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.floating-telegram
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports66.xyz##.floating-telegram
 discovery.com##.followus
 petersenshunting.com##.lity
 petersenshunting.com##.is-newsletter
@@ -611789,6 +611859,7 @@ redgol.cl##.whatsapp-link
 abc.es###sectionCintilloABC
 vtomske.ru##.container-md:has(> div.mb-20 > div.material-follow-us)
 petbook.de,techbook.de,fitbook.de,myhomebook.de###la-paperboy-widget
+petbook.de,techbook.de,fitbook.de,myhomebook.de##.fig--embed:has(> .embed:only-child > .embed__wrapper:only-child > iframe[src^="https://resources-production.la.welt.de/la-paperboy-widget/"]:only-child)
 wellandgood.com##.emailSignup-borderRadius
 pbs.org##.subscribe__form-wrapper
 pbs.org#%#//scriptlet('set-cookie', 'popupIsClosed', '1')
@@ -613882,7 +613953,7 @@ technologynetworks.com##.base_subscribe_footer
 price.ua##.media-subscription-block
 uazmi.net##.button-banner
 forum.golem.de,wirtualnemedia.pl,gizmodo.com.au,kotaku.com.au,lifehacker.com.au,aeroxplorer.com,fitforfun.de##.subscribe-newsletter
-coachweb.com,fourfourtwo.com,tomshardware.com,marieclaire.com,windowscentral.com,androidcentral.com,imore.com###newsletter-slice
+tvtechnology.com,homebuilding.co.uk,petsradar.com,countrylife.co.uk,coachweb.com,fourfourtwo.com,tomshardware.com,marieclaire.com,windowscentral.com,androidcentral.com,imore.com###newsletter-slice
 playground.ru##.float-teaser
 newsroom.paypal-corp.com##.wd_yellow-background.mt-3
 babylonbee.com#?#.my-3 > div.bg-gray-50:has(> div.rounded-lg > div.w-full > form[action="/newsletter"])
@@ -619237,6 +619308,9 @@ buttondown.email#@##subscribe-form
 ##head[prefix~="medium-com:"] ~ body .js-openInAppButton
 ##head[prefix~="medium-com:"] ~ body .js-postActionsBarContent > .js-readNextInteractions
 rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepeti.com,rabota.by,temp-mail.org,ortobom.com.br,dicionarioinformal.com.br,5-fifth.com,news.sky.com,chat.babel.com,getwordly.com,school-turnup.com,naked-science.ru,vod.tvp.pl,tvn24.pl,m.lamoda.ru,lkfl2.nalog.ru,kocailem.com,dartworld.shopgate.com,m.alles10euro.de,dodopizza.ru,allo.ua,tempo.co,beymen.com,tvnmeteo.tvn24.pl,outsidetv.com,golfchannel.com,sportsnet.ca,euronews.com,pkobp.pl,tesco.hu,prima.hu,immobilienscout24.de,lcwaikiki.com,m.sigrun-woehr.com,transfermarkt.de,fragfinn.de,hh.ru,eraffe24.de,infranken.de,m.computeruniverse.net,m.emp.de,meduza.io##body .smartbanner
+translate.yandex.ru###downloadAppBanner
+boxcard.jp##.blog-app-promo
+boxcard.jp###dynamic-app-store-link
 ksta.de##div[aria-label="App promo banner"]
 cinemaos.*#%#//scriptlet('set-local-storage-item', 'cinemaos:app-downloads-dismissed', '1')
 rts.rs##.footer-download
@@ -628636,6 +628710,11 @@ hd.kinopoisk.ru#%#//scriptlet('trusted-click-element', 'body.body div.ReactModal
 www.kinopoisk.ru#$#header[class][style*="--header-height:150px"] > div > img { display: none !important; }
 www.kinopoisk.ru#$#header[class][style*="--header-height:150px"] > div.header-navigation { margin-top: 0 !important; }
 www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-footer-promotion.subscription-title"])
+cian.ru##ul[class*="newbuilding-recommendations"] > li:has(> div > div[data-testid="NewbuildingBanner"])
+cian.ru##button[data-testid="PurchaseGiftRecommendation"]
+gamemakers.jp##a.banner:not([href^="https://hr.geeq.co.jp/"]):not([href^="https://www.amazon.co.jp/"])
+gamemakers.jp##.l-home-hero-markee
+gamemakers.jp##.l-home-article-banner
 pikabu.ru##.stories-feed__container > article:is([data-author-name="PikabuGames"], [data-author-name="Пикабу.Промокоды"])
 pikabu.ru##.feed-games-carousel
 pikabu.ru##.stories-feed__container > div[data-v-app]
@@ -639636,7 +639715,7 @@ newduba.cn###jq_youxi
 ||205.209.138.102^
 ||23.231.151.252^
 ||trafficmanager.net/o.js
-||jj0vthns6k.com^
+||cwi7dgpfj.com^
 ||rrunion.com^$third-party
 ##a[href*=".1699ai.top"]
 ##a[href*=".6666ai.top"]
@@ -665719,36 +665798,52 @@ browsershots.org#@#.advert_area
 ||alipromo.com^
 ||alitems.com^
 ||atdmt.com^
-||averageblue.com^
-||boiteuangtitbits.cyou^
 ||buyeasy.by^
+||c0a2319282.com^
+||crawlymangers.com^
 ||demand.supply^$script
+||dfifgtileuypv.com^
+||dweajtalx.in^
+||ebktxoiufxolv.website^
+||edplotwooing.click^
+||efbkuemaoscnc.space^
+||eringosanfract.com^
+||esllerhlgjkrz.website^
+||espiglebumpy.com^
 ||fl.corniercuffed.qpon^
+||flkvunhdcfyng.website^
 ||fwmrm.net^
 ||googletagservices.com^
+||gormawdilemi.cyou^
+||handarmsarcoma.click^
 ||hazicu.hothomefuck.com^
-||ifknfqcfksyrb.space^
+||hktzogllluaqm.space^
 ||imasdk.googleapis.com^
-||izdqjwkgioinb.site^
-||juihmbpgedcxr.site^
+||italianrawer.cyou^
 ||kqzyfj.com^
 ||loadercdn.com^
 ||macro.adnami.io^
 ||monetag.com^
 ||ntv.io^
 ||ojrq.net^
+||ostentxylyl.rest^
 ||paid.outbrain.com^
-||pciykygquroef.site^
-||pmffnwbmqcyeh.site^
 ||record.betzillopartners.com^
 ||record.thepokiespartners.com^
 ||redirectingat.com^
+||replaytitterquet.cfd^
 ||rubiconproject.com^
+||spritestyles.com^
+||tbzglmnqsyrqd.website^
+||tiburontubules.com^
 ||totaladblock.com^
+||tybnpgthkcmra.space^
 ||videoplaza.tv^
 ||wpnrtnmrewunrtok.xyz^
-||zwbodmccixhnx.space^
-||zyctyhixejivr.online^
+||wwflppegehphc.online^
+||xodsxvirtuanw.space^
+||xt4qvilkevo2u5h3m6.rest^
+||zisrvsdncuqyo.space^
 ||0i0i0i0.com^$document
 ||1asb.com^$document
 ||2bestoffer.com^$document
@@ -666553,6 +666648,7 @@ browsershots.org#@#.advert_area
 ||adversal.com^$third-party
 ||adverticum.net^$third-party
 ||advertise.com^$third-party
+||advertise.sh^$third-party
 ||advertisespace.com^$third-party
 ||advertising365.com^$third-party
 ||advertnative.com^$third-party
@@ -666813,6 +666909,7 @@ browsershots.org#@#.advert_area
 ||contextuads.com^$third-party
 ||cookpad-ads.com^$third-party
 ||coolerads.com^$third-party
+||coreads.net^$third-party
 ||coull.com^$third-party
 ||cpaclickz.com^$third-party
 ||cpagrip.com^$third-party
@@ -668575,7 +668672,6 @@ browsershots.org#@#.advert_area
 ||hqtrk.com^$popup
 ||hrtye.com^$popup
 ||hrtyh.com^$popup
-||html-load.com^$popup
 ||htmonster.com^$popup
 ||hue2n.com^$popup
 ||hue4c.com^$popup
@@ -670462,6 +670558,7 @@ browsershots.org#@#.advert_area
 ||cdn.makemula.ai/js/mula.js
 ||cdn.neighbourly.co.nz/widget/$subdocument
 ||cdn.speakup.ai/cookie-sync.js
+||cdn.tds.bid^
 ||cdn.thrad.ai^
 ||cdn.vaughnsoft.net/abvs/
 ||cdn.viously.com/js/sdk/boot.js$domain=~aufeminin.com|~futura-sciences.com|~gamekult.com|~gbnews.com|~jeanmarcmorandini.com|~lesnumeriques.com|~marmiton.org|~melty.fr|~nextplz.fr|~the-race.com
@@ -670598,6 +670695,7 @@ browsershots.org#@#.advert_area
 ||infibeam.com/affiliate/
 ||inrdeals.com^$third-party
 ||instant-gaming.com/affgames/
+||instruments.tds.bid^
 ||ivisa.com/widgets/*utm_medium=affiliate$subdocument,third-party
 ||j.bids.ws^
 ||jam.hearstapps.com/js/renderer.js
@@ -670662,6 +670760,7 @@ browsershots.org#@#.advert_area
 ||onnetwork.tv/widget/
 ||onrender.com/api/ads/
 ||ooproxy.azurewebsites.net^$xmlhttprequest,domain=imasdk.googleapis.com
+||openrtb.tds.bid^
 ||opti-digital.com/js/presync.html
 ||orangebuddies.nl/image/banners/
 ||outbrainimg.com/transform/$media,third-party
@@ -671287,6 +671386,7 @@ $third-party,xmlhttprequest,domain=mega4upload.net
 ||api.production.k8s.y3o.tv/nevarro/video-ads/$domain=yallo.tv
 ||api.thefinancialexpress.com.bd/api/ads/
 ||apkcube.com/loader.js
+||apkcube.com/vxcobygygr.js
 ||app.mps.vsnt.net/fetch/ext/load-rottentomatoes-web.js$domain=rottentomatoes.com
 ||appteka.store/api/banners?
 ||aps.dz/en/_next/*banner$image
@@ -672580,6 +672680,7 @@ $popup,domain=07c225f3.online|content-loader.com|css-load.com|html-load.cc|html-
 ||sexvid.pro/knxx/
 ||sexvid.pro/rrt/
 ||sexvid.xxx/ghjk/
+||sexvid.xxx/orca/
 ||simpcity.network/smp/
 ||simply-hentai.com/prod/
 ||sleazyneasy.com/contents/images-banners/
@@ -679124,6 +679225,7 @@ tftactics.gg##.wrapper-lb1
 cyberscore.live##.wrapper-partner-rb
 thatprivacyguy.com##.ws-slotb
 webtoolhub.com##.wth_zad_text
+wikiwand.com##.ww-ad-space
 forums.ventoy.net##.wwads-cn
 wwfoldschool.com##.wwfol-entity-placement
 waterfordwhispersnews.com##.wwn-ad-unit
@@ -679184,7 +679286,7 @@ browardpalmbeach.com,dallasobserver.com,miaminewtimes.com,phoenixnewtimes.com,we
 gab.com##[aria-label*="Sponsored:"]
 stremio-addons.net##[aria-label*="sponsored"]
 issuu.com##[aria-label="Advert"]
-thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
+sbs.com.au,thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
 alternativeto.net##[aria-label="Official partner"]
 foodlion.com##[aria-label="Sponsored Ad"]
 wsj.com##[aria-label="Sponsored Offers"]
@@ -679967,7 +680069,7 @@ kitguru.net##a[id^="href-ad-"]
 home-barista.com,washingtontimes.com##a[onclick]
 zeroupload.com##a[onclick][href^="javascript"]
 dailytruthreport.com##a[onclick^="javascript:window.open('https://bit.ly/"]
-simpleflying.com##a[rel*="sponsored"]
+controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 amishamerica.com##a[rel="nofollow"] > img
 gab.com##a[rel="noopener"][target="_blank"][href^="https://grow.gab.com/go/"]
 downforeveryoneorjustme.com,eupersonalfinance.eu,useragents.me##a[rel="sponsored"]
@@ -680038,6 +680140,7 @@ tribuna.com##div[class$="_ads-container"]
 azuremagazine.com##div[class$="azoa"]
 abcnews4.com,wach.com##div[class*="MidArticleAdUnit_"]
 wsj.com##div[class*="WSJTheme--adWrapper"]
+wionews.com##div[class*="_adsBlock"]
 pcgamer.com,techcrunch.com,tomsguide.com,tomshardware.com##div[class*="ad-unit"]
 aajtakcampus.in##div[class*="ads_ads_container__"]
 dallasnews.com##div[class*="features-ads"]
@@ -680678,6 +680781,7 @@ deliveroo.*##li[class*="_cell-full-width"]:has(h3):not(:has(a[href], [data-testi
 deliveroo.*##li[class^="HomeFeedGrid"]:has([data-testid="sponsored-tag"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="label"])
 deliveroo.*##li[class^="Slide-"]:has(div[data-testid="sponsored-tag"] > p[data-testid="sponsored-tag-label"])
+instacart.*##li[data-index]:has(> div[data-item-card] pv-tag)
 leroymerlin.*##li[data-product-list-id*="sponsored"]
 walmart.*##section[data-dca-type="module"]:has(img[src^="https://i5.walmartimages.ca/dfw/8822aef6-854b/k2-_cb5cd2e8-b2ce-4ab7-b954-e86bea1e7648.v1.jpg"])
 etherscan.io###ContentPlaceHolder1_maintable > .card > .row:has(a[href="/contactusadvertise"])
@@ -684173,7 +684277,7 @@ gamcore.com##li.d-md-block > a[rel]
 @@||adsninja.ca^$stylesheet,xmlhttprequest,domain=androidpolice.com|babygaga.com|backyardboss.net|carbuzz.com|cbr.com|collider.com|dualshockers.com|footballfancast.com|footballleagueworld.co.uk|gamerant.com|givemesport.com|hardcoregamer.com|hotcars.com|howtogeek.com|makeuseof.com|moms.com|movieweb.com|pocket-lint.com|pocketnow.com|screenrant.com|simpleflying.com|thegamer.com|therichest.com|thesportster.com|thethings.com|thetravel.com|topspeed.com|xda-developers.com
 @@||googleads.g.doubleclick.net/ads/controlcookies/getcookies$domain=adssettings.google.com
 @@||googleads.g.doubleclick.net/ads/preferences/$domain=googleads.g.doubleclick.net
-@@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$domain=247sports.com|4029tv.com|bet.com|bloomberg.co.jp|bloomberg.com|cbc.ca|cbssports.com|cc.com|digi24.ro|gbnews.com|history.com|kcci.com|kcra.com|kmbc.com|koat.com|koco.com|ksbw.com|mynbc5.com|paramountplus.com|s.yimg.jp|sbs.com.au|sonyliv.com|tv.rakuten.co.jp|vk.sportsbull.jp|wapt.com|watchcharge.com|wbaltv.com|wcvb.com|wdsu.com|wesh.com|wgal.com|wisn.com|wjcl.com|wlky.com|wlwt.com|wmtw.com|wmur.com|worldsurfleague.com|wpbf.com|wtae.com|wvtm13.com|wxii12.com|wyff4.com
+@@||imasdk.googleapis.com/js/sdkloader/ima3_dai.js$domain=247sports.com|4029tv.com|bet.com|bloomberg.co.jp|cbc.ca|cbssports.com|cc.com|digi24.ro|gbnews.com|history.com|kcci.com|kcra.com|kmbc.com|koat.com|koco.com|ksbw.com|mynbc5.com|paramountplus.com|s.yimg.jp|sbs.com.au|sonyliv.com|tv.rakuten.co.jp|vk.sportsbull.jp|wapt.com|watchcharge.com|wbaltv.com|wcvb.com|wdsu.com|wesh.com|wgal.com|wisn.com|wjcl.com|wlky.com|wlwt.com|wmtw.com|wmur.com|worldsurfleague.com|wpbf.com|wtae.com|wvtm13.com|wxii12.com|wyff4.com
 @@||pubads.g.doubleclick.net/ondemand/hls/$domain=history.com
 @@||imasdk.googleapis.com/js/core/bridge*.html$subdocument,domain=~airtelxstream.in|~danet.vn|~einthusan.tv|~sonyliv.com|~spotify.com
 @@||imasdk.googleapis.com/pal/sdkloader/pal.js$domain=pluto.tv|stirr.com|tunein.com
@@ -686654,6 +686758,7 @@ gamcore.com##li.d-md-block > a[rel]
 /shreddit/perfMetrics
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simple_reach.js
 /simtracker.min.js
 /site24x7rum-min.js
@@ -687893,6 +687998,7 @@ _WebVitalsReporter_
 /tracking/email.php
 /trcksp.
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -687977,6 +688083,7 @@ omni.soundestlink.com$image
 ||briskpelican.io^
 ||btldr.net^
 ||bx-cloud.com^
+||bydata.com^
 ||bydst.com^
 ||bytes.media^
 ||cadsuta.net^
@@ -690681,6 +690788,7 @@ omni.soundestlink.com$image
 ||verticalscope.com^$third-party
 ||verticalsearchworks.com^$third-party
 ||vertster.com^$third-party
+||vettafi.com^$third-party
 ||video.oms.eu^$third-party
 ||videoamp.com^$third-party
 ||videos.oms.eu^$third-party
@@ -692433,7 +692541,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
-||cdn.tds.bid/bid.js
 ||cdn.tolt.io/tolt.js
 ||cdn.zeroclick.io/scripts/badge.js
 ||cdn.zg-api.com/a/z/js/v1/analytics.js
@@ -693419,6 +693526,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||px-cloud.net/b/c/beacon
 ||px-cloud.net/b/s
 ||px.owneriq.net^
+||px.tds.bid^
 ||pxchk.net/b/s
 ||qcloud.com/report.go?
 ||qiota.com/assets/qiotasession.gif?
@@ -694185,6 +694293,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||wieistmeineip.de/ip-address/$third-party
 ||wo-cloud.com^$ping
 ||xnewsletter.de/count/counter.php?
+||checkout.tabby.ai/dp-event-collector/
 ||shofonline.org/javashofnet/ti.js
 ||wsimg.com/signals/$script,third-party
 ||wsimg.com/traffic-assets/$script,third-party
@@ -694960,6 +695069,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||beforeitsnews.com/core/ajax/counter/count.php^
 ||behance.net/log
 ||behance.net/v2/logs
+||benzinga.com/www/data_collector
 ||beoecomapim.bang-olufsen.com^
 ||bestpornsites.tv/i/js/extra/metrics.js
 ||bfp.capitalone.com^
@@ -696161,6 +696271,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||rt.prnewswire.com^
 ||rta2.inews.co.uk^
 ||rtds.progressive.com^
+||rudtrack.theepochtimes.com^
 ||rum.battle.net^
 ||rum.cdnpure.com^
 ||rumble.com/l/
@@ -696384,6 +696495,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stubhub.com/a/icph
 ||stytch.com/sdk/v1/events
 ||suaurl.com/adblock/js/smarttag.js
+||subsapi.epoch.cloud/db/senddata
 ||substrate.office.com/search/api/v1/events
 ||sudokupad.app/api/event
 ||sumsub.com/api/tunnel/
@@ -697161,7 +697273,7 @@ bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
-kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
+danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
 billboard.com,deadline.com,goldderby.com,hollywoodreporter.com,nj.com,robbreport.com,rollingstone.com,weather.com##+js(acs, setTimeout, succeedscene.com)
 foxbusiness.com,foxnews.com##+js(aeld, /load|error/, \,G=null)\,clearTimeout(K)\,!)
@@ -710755,6 +710867,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||2m.ma/tracking/
 ||khamsat.com/ajax/account_stats?
 ||mosoah.com/analytics.js
+||razi.sa/_app/e/api/s/track
 ||stats.panet.com^
 ||strema.top/ping/?
 ||insight.olx.ba^
@@ -714606,7 +714719,6 @@ Blocklist of hostnames and domains for blocking ads, trackers and others (format
 127.0.0.1 internetfuel.com
 127.0.0.1 interreklame.de
 127.0.0.1 ioam.de
-127.0.0.1 ip.ro
 127.0.0.1 iperceptions.com
 127.0.0.1 ipredictive.com
 127.0.0.1 ipstack.com
@@ -720968,6 +721080,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||03teste.com^
 ||0807.st^
 ||0gceg2w8jb4hkgq.s3.ap-south-1.amazonaws.com^
+||0water.tattoo^
 ||1.10.211.69^
 ||1.117.74.144^
 ||1.14.181.139^
@@ -721005,7 +721118,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||10.185.202.64.host.secureserver.net^
 ||10.2.0.2^
 ||100.1.77.189^
-||100.1.84.193^
 ||100.10.1.152^
 ||100.10.1.176^
 ||100.10.4.107^
@@ -721043,14 +721155,12 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||101.108.252.236^
 ||101.108.254.97^
 ||101.108.255.155^
-||101.108.5.0^
 ||101.108.5.151^
 ||101.108.5.206^
 ||101.108.5.221^
 ||101.108.6.212^
 ||101.108.6.61^
 ||101.108.60.160^
-||101.108.60.81^
 ||101.108.64.45^
 ||101.108.64.49^
 ||101.108.73.165^
@@ -721146,7 +721256,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||103.101.153.27^
 ||103.102.46.200^
 ||103.106.191.181^
-||103.106.250.161^
 ||103.107.97.42^
 ||103.110.19.60^
 ||103.110.22.67^
@@ -721157,6 +721266,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||103.114.162.51^
 ||103.114.203.217^
 ||103.114.76.252^
+||103.115.56.12^
 ||103.115.57.95^
 ||103.116.190.93^
 ||103.116.52.140^
@@ -721261,6 +721371,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||103.24.109.109^
 ||103.24.217.88^
 ||103.243.4.165^
+||103.244.172.138^
 ||103.244.172.178^
 ||103.244.172.36^
 ||103.244.172.48^
@@ -721283,7 +721394,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||103.26.86.47^
 ||103.27.157.126^
 ||103.27.157.16^
+||103.3.60.248^
 ||103.30.92.188^
+||103.31.100.26^
 ||103.31.103.127^
 ||103.31.103.204^
 ||103.36.80.114^
@@ -721355,6 +721468,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||104.238.149.90^
 ||104.244.76.33^
 ||104.244.78.30^
+||104.248.62.169^
 ||104.249.10.240^
 ||104.251.180.214^
 ||104.64.0.199^
@@ -721371,6 +721485,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.155.52.220^
 ||105.155.59.49^
 ||105.155.69.229^
+||105.156.55.192^
 ||105.156.65.41^
 ||105.156.76.25^
 ||105.157.124.212^
@@ -721408,6 +721523,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.184.126.95^
 ||105.184.13.146^
 ||105.184.130.169^
+||105.184.131.121^
 ||105.184.135.115^
 ||105.184.136.237^
 ||105.184.136.90^
@@ -721448,6 +721564,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.184.208.235^
 ||105.184.211.100^
 ||105.184.211.112^
+||105.184.213.107^
 ||105.184.22.217^
 ||105.184.220.66^
 ||105.184.220.67^
@@ -721489,8 +721606,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.184.69.68^
 ||105.184.7.216^
 ||105.184.7.4^
-||105.184.7.6^
-||105.184.72.17^
 ||105.184.72.233^
 ||105.184.76.124^
 ||105.184.76.156^
@@ -721524,7 +721639,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.186.125.205^
 ||105.186.127.175^
 ||105.186.131.163^
-||105.186.135.207^
+||105.186.144.109^
 ||105.186.144.173^
 ||105.186.149.113^
 ||105.186.153.86^
@@ -721538,6 +721653,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.186.176.194^
 ||105.186.181.226^
 ||105.186.181.231^
+||105.186.183.112^
 ||105.186.183.169^
 ||105.186.183.234^
 ||105.186.184.113^
@@ -721566,6 +721682,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.186.238.251^
 ||105.186.240.247^
 ||105.186.241.211^
+||105.186.247.19^
 ||105.186.247.212^
 ||105.186.247.242^
 ||105.186.247.57^
@@ -721625,7 +721742,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.224.192.172^
 ||105.224.222.179^
 ||105.224.222.45^
-||105.224.228.138^
 ||105.224.24.252^
 ||105.224.240.109^
 ||105.224.240.115^
@@ -721685,6 +721801,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.225.100.170^
 ||105.225.101.223^
 ||105.225.107.104^
+||105.225.107.162^
+||105.225.107.254^
 ||105.225.107.62^
 ||105.225.111.24^
 ||105.225.113.200^
@@ -721729,7 +721847,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.225.40.144^
 ||105.225.46.164^
 ||105.225.46.193^
-||105.225.46.86^
 ||105.225.48.33^
 ||105.225.53.176^
 ||105.225.53.47^
@@ -721737,6 +721854,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.225.6.143^
 ||105.225.6.190^
 ||105.225.6.210^
+||105.225.6.214^
 ||105.225.64.106^
 ||105.225.64.91^
 ||105.225.69.120^
@@ -721772,6 +721890,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||105.226.6.223^
 ||105.226.64.252^
 ||105.226.64.72^
+||105.226.7.113^
 ||105.226.7.171^
 ||105.226.7.80^
 ||105.228.61.96^
@@ -721820,6 +721939,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||106.59.3.225^
 ||106.59.8.82^
 ||106.60.47.23^
+||107.150.20.229^
 ||107.152.37.81^
 ||107.172.10.154^
 ||107.172.132.201^
@@ -721829,7 +721949,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||107.172.135.6^
 ||107.172.148.215^
 ||107.172.172.208^
-||107.172.172.220^
 ||107.172.191.83^
 ||107.172.206.125^
 ||107.172.209.126^
@@ -721843,7 +721962,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||107.173.143.44^
 ||107.173.227.116^
 ||107.173.227.117^
-||107.173.227.124^
 ||107.173.227.126^
 ||107.173.227.83^
 ||107.174.33.14^
@@ -721861,8 +721979,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||107.175.88.80^
 ||107.180.89.159^
 ||107.181.241.102^
+||107.189.20.194^
 ||107.198.40.184^
 ||108.137.82.100^
+||108.165.29.183^
 ||108.165.95.10^
 ||108.165.95.17^
 ||108.165.95.35^
@@ -721870,6 +721990,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||108.168.10.70^
 ||108.168.45.166^
 ||108.170.136.155^
+||108.181.20.35^
 ||108.187.43.222^
 ||108.59.0.53^
 ||108.61.166.232^
@@ -721988,6 +722109,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||110.227.209.99^
 ||110.24.36.4^
 ||110.34.29.8^
+||110.38.8.233^
 ||110.38.8.88^
 ||110.4.13.252^
 ||110.40.157.86^
@@ -722046,7 +722168,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||111.88.7.48^
 ||111.90.143.21^
 ||111.92.157.237^
-||111.92.157.244^
 ||11111111111111111111111111111111.solosquad.cfd^
 ||1117kkllj.oss-cn-hongkong.aliyuncs.com^
 ||112.109.204.122^
@@ -722222,6 +722343,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||112.248.107.150^
 ||112.248.107.178^
 ||112.248.107.46^
+||112.248.108.253^
 ||112.248.109.240^
 ||112.248.109.46^
 ||112.248.111.128^
@@ -722294,6 +722416,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||112.248.29.173^
 ||112.248.60.23^
 ||112.248.63.187^
+||112.248.63.84^
 ||112.248.72.159^
 ||112.248.80.87^
 ||112.248.81.107^
@@ -722303,6 +722426,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||112.248.83.18^
 ||112.248.97.125^
 ||112.249.164.161^
+||112.249.165.248^
 ||112.249.165.30^
 ||112.249.195.135^
 ||112.249.57.228^
@@ -722325,6 +722449,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||112.254.146.106^
 ||112.254.194.251^
 ||112.254.21.177^
+||112.254.228.234^
 ||112.254.233.217^
 ||112.254.7.93^
 ||112.255.106.244^
@@ -722339,6 +722464,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||112.4.110.22^
 ||112.4.110.42^
 ||112.44.253.35^
+||112.65.26.229^
+||112.78.185.154^
 ||112.78.43.109^
 ||112.82.137.139^
 ||112.84.20.87^
@@ -722378,7 +722505,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.160.251.236^
 ||113.165.45.203^
 ||113.168.88.3^
-||113.17.176.184^
 ||113.17.176.70^
 ||113.175.226.94^
 ||113.203.196.89^
@@ -722389,6 +722515,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.205.198.6^
 ||113.205.199.167^
 ||113.205.23.106^
+||113.206.163.251^
 ||113.206.164.142^
 ||113.206.4.6^
 ||113.206.97.32^
@@ -722400,7 +722527,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.221.11.64^
 ||113.221.14.251^
 ||113.221.14.89^
-||113.221.15.241^
 ||113.221.24.224^
 ||113.221.24.231^
 ||113.221.25.146^
@@ -722442,7 +722568,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.228.135.163^
 ||113.228.140.43^
 ||113.228.146.85^
-||113.228.149.83^
 ||113.228.150.27^
 ||113.228.154.133^
 ||113.228.155.216^
@@ -722523,7 +722648,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.231.117.221^
 ||113.231.123.158^
 ||113.231.17.161^
-||113.231.19.37^
 ||113.231.199.231^
 ||113.231.20.106^
 ||113.231.202.211^
@@ -722557,6 +722681,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.233.75.165^
 ||113.234.198.81^
 ||113.235.15.208^
+||113.235.8.229^
 ||113.236.107.249^
 ||113.236.116.44^
 ||113.236.118.39^
@@ -722595,6 +722720,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.237.184.63^
 ||113.237.229.123^
 ||113.237.229.195^
+||113.237.230.5^
 ||113.237.230.6^
 ||113.237.231.174^
 ||113.237.240.139^
@@ -722643,7 +722769,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||113.238.193.62^
 ||113.238.228.103^
 ||113.238.228.133^
-||113.238.228.3^
 ||113.238.228.9^
 ||113.238.229.213^
 ||113.238.236.218^
@@ -722732,7 +722857,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||114.227.224.223^
 ||114.227.225.131^
 ||114.227.52.147^
-||114.227.56.221^
 ||114.227.61.86^
 ||114.227.63.106^
 ||114.227.63.225^
@@ -722760,6 +722884,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||114.239.44.32^
 ||114.239.56.148^
 ||114.239.82.150^
+||114.31.8.22^
 ||114.31.8.25^
 ||114.39.128.44^
 ||114.39.130.148^
@@ -722819,7 +722944,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.201.178.194^
 ||115.201.195.91^
 ||115.203.155.124^
-||115.203.66.96^
 ||115.203.74.234^
 ||115.203.85.31^
 ||115.204.23.50^
@@ -722833,6 +722957,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.206.13.168^
 ||115.206.16.89^
 ||115.206.222.83^
+||115.206.27.21^
 ||115.206.49.59^
 ||115.206.54.233^
 ||115.207.64.199^
@@ -722858,6 +722983,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.227.112.220^
 ||115.227.171.3^
 ||115.229.226.119^
+||115.229.235.107^
 ||115.230.115.24^
 ||115.230.119.87^
 ||115.230.16.21^
@@ -722951,7 +723077,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.48.163.59^
 ||115.48.20.227^
 ||115.48.22.47^
-||115.48.238.219^
 ||115.48.239.131^
 ||115.48.24.224^
 ||115.48.24.91^
@@ -723016,7 +723141,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.49.200.52^
 ||115.49.200.78^
 ||115.49.200.82^
-||115.49.201.132^
 ||115.49.201.133^
 ||115.49.201.200^
 ||115.49.201.206^
@@ -723137,6 +723261,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.49.93.49^
 ||115.49.95.213^
 ||115.50.0.48^
+||115.50.0.72^
 ||115.50.100.127^
 ||115.50.101.241^
 ||115.50.101.246^
@@ -723167,11 +723292,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.50.158.226^
 ||115.50.159.177^
 ||115.50.168.193^
+||115.50.171.238^
 ||115.50.172.148^
 ||115.50.173.159^
 ||115.50.177.218^
 ||115.50.177.89^
 ||115.50.18.210^
+||115.50.188.236^
 ||115.50.190.215^
 ||115.50.202.112^
 ||115.50.202.231^
@@ -723251,11 +723378,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.50.66.161^
 ||115.50.67.134^
 ||115.50.68.155^
-||115.50.68.1^
 ||115.50.69.119^
 ||115.50.69.172^
 ||115.50.7.28^
-||115.50.7.47^
 ||115.50.7.97^
 ||115.50.70.95^
 ||115.50.75.75^
@@ -723302,10 +723427,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.51.19.117^
 ||115.51.20.5^
 ||115.51.206.170^
-||115.51.21.226^
 ||115.51.213.153^
 ||115.51.213.31^
 ||115.51.213.91^
+||115.51.218.60^
 ||115.51.219.104^
 ||115.51.22.68^
 ||115.51.220.68^
@@ -723324,6 +723449,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.51.81.108^
 ||115.51.81.89^
 ||115.51.83.109^
+||115.51.84.211^
 ||115.51.86.182^
 ||115.51.88.191^
 ||115.51.89.179^
@@ -723400,6 +723526,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.53.202.204^
 ||115.53.202.226^
 ||115.53.203.204^
+||115.53.208.76^
 ||115.53.208.81^
 ||115.53.209.112^
 ||115.53.209.120^
@@ -723438,7 +723565,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.54.111.21^
 ||115.54.113.174^
 ||115.54.113.9^
-||115.54.114.29^
 ||115.54.116.252^
 ||115.54.116.7^
 ||115.54.117.163^
@@ -723446,7 +723572,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.54.130.255^
 ||115.54.132.20^
 ||115.54.133.187^
-||115.54.145.23^
 ||115.54.145.93^
 ||115.54.150.106^
 ||115.54.150.189^
@@ -723638,7 +723763,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.55.28.19^
 ||115.55.31.152^
 ||115.55.31.207^
-||115.55.32.62^
 ||115.55.32.63^
 ||115.55.37.173^
 ||115.55.38.107^
@@ -723680,6 +723804,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.55.55.100^
 ||115.55.55.103^
 ||115.55.55.172^
+||115.55.55.210^
 ||115.55.56.129^
 ||115.55.56.171^
 ||115.55.56.33^
@@ -723766,7 +723891,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.56.154.91^
 ||115.56.155.17^
 ||115.56.155.196^
-||115.56.155.201^
 ||115.56.156.131^
 ||115.56.156.154^
 ||115.56.156.34^
@@ -723828,7 +723952,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.57.167.118^
 ||115.57.18.198^
 ||115.57.18.36^
-||115.57.180.108^
 ||115.57.180.160^
 ||115.57.180.244^
 ||115.57.180.25^
@@ -723838,7 +723961,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.57.183.137^
 ||115.57.183.7^
 ||115.57.186.197^
-||115.57.186.6^
 ||115.57.194.125^
 ||115.57.194.13^
 ||115.57.195.159^
@@ -723878,7 +724000,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.57.235.220^
 ||115.57.237.143^
 ||115.57.237.190^
-||115.57.238.102^
 ||115.57.238.222^
 ||115.57.239.216^
 ||115.57.239.31^
@@ -723959,6 +724080,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.58.171.58^
 ||115.58.172.28^
 ||115.58.172.67^
+||115.58.175.14^
 ||115.58.175.161^
 ||115.58.176.160^
 ||115.58.177.21^
@@ -723966,7 +724088,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.58.179.210^
 ||115.58.179.240^
 ||115.58.179.244^
-||115.58.180.160^
 ||115.58.180.67^
 ||115.58.181.105^
 ||115.58.181.174^
@@ -724058,10 +724179,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.61.11.118^
 ||115.61.111.244^
 ||115.61.112.146^
-||115.61.112.176^
 ||115.61.112.207^
 ||115.61.112.26^
-||115.61.112.8^
 ||115.61.113.254^
 ||115.61.113.50^
 ||115.61.115.233^
@@ -724082,6 +724201,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.61.118.230^
 ||115.61.118.253^
 ||115.61.118.53^
+||115.61.119.212^
 ||115.61.119.59^
 ||115.61.120.15^
 ||115.61.120.91^
@@ -724231,7 +724351,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.63.166.56^
 ||115.63.167.38^
 ||115.63.185.171^
-||115.63.189.198^
 ||115.63.191.0^
 ||115.63.191.215^
 ||115.63.200.61^
@@ -724259,6 +724378,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||115.63.246.12^
 ||115.63.247.181^
 ||115.63.247.87^
+||115.63.249.136^
 ||115.63.37.144^
 ||115.63.37.81^
 ||115.63.48.241^
@@ -724321,10 +724441,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||116.138.188.89^
 ||116.138.190.110^
 ||116.138.191.211^
+||116.138.202.124^
 ||116.138.218.96^
 ||116.138.235.185^
 ||116.138.240.235^
-||116.138.241.167^
 ||116.138.242.217^
 ||116.138.242.25^
 ||116.138.242.95^
@@ -724413,11 +724533,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||116.74.177.137^
 ||116.74.82.93^
 ||116.76.206.254^
-||116.77.75.252^
 ||116.90.122.2^
 ||116.90.225.193^
 ||116.90.236.250^
-||117.102.100.74^
 ||117.102.208.80^
 ||117.131.92.150^
 ||117.146.92.46^
@@ -724432,6 +724550,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||117.207.115.38^
 ||117.207.116.117^
 ||117.207.116.31^
+||117.207.203.248^
 ||117.209.124.23^
 ||117.210.197.127^
 ||117.211.208.110^
@@ -724571,7 +724690,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||117.63.242.169^
 ||117.63.244.17^
 ||117.63.244.227^
-||117.63.5.188^
 ||117.63.84.107^
 ||117.63.84.81^
 ||117.63.9.109^
@@ -724594,6 +724712,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||118.120.174.73^
 ||118.125.48.121^
 ||118.140.76.210^
+||118.141.180.209^
 ||118.172.109.106^
 ||118.173.109.193^
 ||118.173.198.115^
@@ -724628,10 +724747,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||118.25.68.152^
 ||118.250.1.137^
 ||118.250.1.203^
-||118.250.3.143^
 ||118.251.114.47^
 ||118.251.115.180^
 ||118.251.115.23^
+||118.251.115.54^
 ||118.251.12.82^
 ||118.251.13.202^
 ||118.251.9.23^
@@ -724687,7 +724806,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.114.155.199^
 ||119.114.171.160^
 ||119.114.174.161^
-||119.114.225.60^
 ||119.114.57.107^
 ||119.114.58.206^
 ||119.114.59.150^
@@ -724710,7 +724828,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.115.241.65^
 ||119.115.254.82^
 ||119.115.64.72^
-||119.115.65.183^
 ||119.115.78.157^
 ||119.115.82.97^
 ||119.115.94.249^
@@ -724907,7 +725024,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.180.14.117^
 ||119.180.52.5^
 ||119.180.53.149^
-||119.180.62.17^
 ||119.180.63.124^
 ||119.180.79.16^
 ||119.180.93.105^
@@ -724925,6 +725041,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.183.39.241^
 ||119.183.5.86^
 ||119.183.52.171^
+||119.183.55.223^
 ||119.183.8.122^
 ||119.184.0.21^
 ||119.184.181.83^
@@ -724959,7 +725076,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.185.243.231^
 ||119.186.141.141^
 ||119.186.146.248^
-||119.186.147.110^
 ||119.186.157.0^
 ||119.186.190.69^
 ||119.186.190.9^
@@ -724996,6 +725112,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.189.161.92^
 ||119.189.163.166^
 ||119.189.172.143^
+||119.189.187.160^
 ||119.189.192.108^
 ||119.189.197.120^
 ||119.189.198.213^
@@ -725011,11 +725128,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.189.48.204^
 ||119.190.166.143^
 ||119.191.167.61^
-||119.191.224.72^
 ||119.193.158.215^
 ||119.206.216.132^
 ||119.236.126.44^
 ||119.236.3.3^
+||119.252.167.172^
 ||119.30.117.179^
 ||119.4.54.6^
 ||119.4.55.146^
@@ -725033,10 +725150,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.91.141.214^
 ||119.91.208.61^
 ||119.98.123.164^
+||119.99.164.11^
 ||119.99.164.18^
 ||119.99.165.161^
 ||119.99.165.199^
-||119.99.166.191^
 ||119.99.166.64^
 ||119.99.167.155^
 ||119.99.248.30^
@@ -725054,6 +725171,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||119.99.254.246^
 ||119.99.255.43^
 ||119.99.255.81^
+||119.99.90.178^
 ||119.99.91.121^
 ||120.10.118.216^
 ||120.11.143.81^
@@ -725126,6 +725244,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||120.28.215.200^
 ||120.28.215.36^
 ||120.28.215.50^
+||120.28.217.230^
 ||120.28.218.112^
 ||120.28.218.170^
 ||120.28.219.218^
@@ -725195,7 +725314,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||120.84.212.45^
 ||120.84.212.73^
 ||120.84.212.86^
-||120.84.212.87^
 ||120.84.212.89^
 ||120.84.212.92^
 ||120.84.212.9^
@@ -725226,6 +725344,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||120.84.214.107^
 ||120.84.214.113^
 ||120.84.214.12^
+||120.84.214.133^
 ||120.84.214.146^
 ||120.84.214.178^
 ||120.84.214.181^
@@ -725239,6 +725358,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||120.84.214.251^
 ||120.84.214.30^
 ||120.84.214.47^
+||120.84.214.60^
+||120.84.214.64^
 ||120.84.214.66^
 ||120.84.214.68^
 ||120.84.214.95^
@@ -725255,6 +725376,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||120.84.215.235^
 ||120.84.215.239^
 ||120.84.215.30^
+||120.84.215.49^
 ||120.84.215.55^
 ||120.84.215.56^
 ||120.84.215.61^
@@ -725268,7 +725390,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||120.84.231.70^
 ||120.86.145.22^
 ||120.86.170.227^
-||120fps.pages.dev^
 ||121.101.129.212^
 ||121.101.79.178^
 ||121.127.253.211^
@@ -725297,7 +725418,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||121.205.208.78^
 ||121.205.253.149^
 ||121.207.52.201^
-||121.224.220.11^
 ||121.226.176.156^
 ||121.226.201.250^
 ||121.226.205.178^
@@ -725427,6 +725547,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.10.240.51^
 ||123.10.25.44^
 ||123.10.27.206^
+||123.10.34.158^
 ||123.10.35.107^
 ||123.10.35.108^
 ||123.10.37.54^
@@ -725449,6 +725570,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.10.70.28^
 ||123.10.70.63^
 ||123.10.70.76^
+||123.10.71.17^
 ||123.10.71.205^
 ||123.10.71.7^
 ||123.11.0.126^
@@ -725477,6 +725599,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.11.15.92^
 ||123.11.168.202^
 ||123.11.175.208^
+||123.11.177.164^
 ||123.11.177.223^
 ||123.11.179.154^
 ||123.11.179.53^
@@ -725543,7 +725666,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.11.98.46^
 ||123.11.99.175^
 ||123.117.136.97^
-||123.12.10.152^
 ||123.12.107.25^
 ||123.12.108.39^
 ||123.12.152.138^
@@ -725577,7 +725699,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.12.226.4^
 ||123.12.226.6^
 ||123.12.226.84^
-||123.12.227.0^
 ||123.12.227.208^
 ||123.12.227.78^
 ||123.12.228.119^
@@ -725657,7 +725778,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.129.152.49^
 ||123.129.154.121^
 ||123.129.155.110^
-||123.129.155.183^
 ||123.129.32.65^
 ||123.129.56.38^
 ||123.129.57.22^
@@ -725739,7 +725859,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.133.22.168^
 ||123.133.246.35^
 ||123.134.58.23^
-||123.135.157.215^
 ||123.135.157.87^
 ||123.135.74.52^
 ||123.14.113.119^
@@ -725789,6 +725908,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.14.216.41^
 ||123.14.217.155^
 ||123.14.218.104^
+||123.14.218.182^
 ||123.14.218.232^
 ||123.14.218.244^
 ||123.14.218.24^
@@ -725844,6 +725964,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.14.40.123^
 ||123.14.41.169^
 ||123.14.42.220^
+||123.14.43.102^
 ||123.14.50.106^
 ||123.14.51.100^
 ||123.14.51.161^
@@ -725865,6 +725986,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.14.90.201^
 ||123.14.91.223^
 ||123.14.92.216^
+||123.14.93.21^
 ||123.14.97.111^
 ||123.14.97.143^
 ||123.14.97.193^
@@ -725911,7 +726033,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.158.52.136^
 ||123.158.95.0^
 ||123.159.131.249^
-||123.159.76.89^
 ||123.159.79.203^
 ||123.161.66.112^
 ||123.161.90.221^
@@ -725934,7 +726055,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.185.222.14^
 ||123.185.223.115^
 ||123.185.244.205^
-||123.185.245.118^
 ||123.185.245.137^
 ||123.185.64.34^
 ||123.185.64.59^
@@ -725948,7 +726068,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.188.205.119^
 ||123.188.214.82^
 ||123.188.42.80^
-||123.188.47.12^
 ||123.188.65.117^
 ||123.188.66.15^
 ||123.188.69.140^
@@ -726023,7 +726142,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.190.226.49^
 ||123.190.226.72^
 ||123.190.226.92^
-||123.190.227.145^
 ||123.190.227.186^
 ||123.190.227.207^
 ||123.190.228.44^
@@ -726043,7 +726161,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.190.3.5^
 ||123.190.3.77^
 ||123.190.7.34^
-||123.190.73.22^
 ||123.190.74.236^
 ||123.190.79.118^
 ||123.190.98.166^
@@ -726124,7 +726241,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.4.234.104^
 ||123.4.234.194^
 ||123.4.234.234^
-||123.4.234.39^
 ||123.4.235.154^
 ||123.4.235.65^
 ||123.4.236.78^
@@ -726191,7 +726307,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||123.5.169.0^
 ||123.5.169.11^
 ||123.5.169.20^
-||123.5.170.49^
 ||123.5.171.111^
 ||123.5.171.112^
 ||123.5.171.149^
@@ -726379,13 +726494,16 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||124.131.143.152^
 ||124.131.143.29^
 ||124.131.148.1^
+||124.131.150.195^
 ||124.131.157.242^
 ||124.131.39.130^
 ||124.131.84.77^
+||124.132.130.73^
 ||124.132.130.84^
 ||124.132.130.96^
 ||124.132.131.136^
 ||124.132.131.179^
+||124.132.131.235^
 ||124.132.132.125^
 ||124.132.206.209^
 ||124.133.243.73^
@@ -726429,7 +726547,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||124.235.239.197^
 ||124.235.250.231^
 ||124.29.194.210^
-||124.29.214.201^
+||124.29.194.2^
 ||124.29.224.111^
 ||124.29.224.23^
 ||124.29.226.103^
@@ -726495,7 +726613,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.106.119.58^
 ||125.106.119.93^
 ||125.106.120.245^
-||125.106.122.6^
 ||125.106.123.126^
 ||125.106.96.203^
 ||125.106.96.63^
@@ -726567,6 +726684,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.24.169.104^
 ||125.24.169.135^
 ||125.24.171.10^
+||125.24.173.229^
 ||125.24.6.201^
 ||125.24.80.156^
 ||125.24.82.234^
@@ -726598,7 +726716,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.40.10.220^
 ||125.40.112.202^
 ||125.40.113.183^
-||125.40.115.183^
 ||125.40.115.93^
 ||125.40.120.120^
 ||125.40.121.194^
@@ -726652,7 +726769,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.40.86.124^
 ||125.40.86.125^
 ||125.40.86.136^
-||125.40.86.221^
 ||125.40.86.224^
 ||125.40.86.231^
 ||125.40.86.247^
@@ -726672,6 +726788,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.41.140.207^
 ||125.41.142.120^
 ||125.41.142.132^
+||125.41.168.222^
 ||125.41.169.115^
 ||125.41.169.180^
 ||125.41.169.44^
@@ -726696,7 +726813,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.41.206.112^
 ||125.41.208.245^
 ||125.41.209.122^
-||125.41.209.99^
 ||125.41.211.84^
 ||125.41.212.60^
 ||125.41.216.23^
@@ -726712,6 +726828,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.41.224.206^
 ||125.41.224.217^
 ||125.41.224.240^
+||125.41.224.73^
 ||125.41.224.82^
 ||125.41.225.115^
 ||125.41.225.190^
@@ -726756,7 +726873,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.41.6.123^
 ||125.41.6.124^
 ||125.41.6.151^
-||125.41.6.16^
 ||125.41.6.81^
 ||125.41.7.206^
 ||125.41.7.38^
@@ -726817,6 +726933,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.42.239.0^
 ||125.42.239.232^
 ||125.42.252.72^
+||125.42.255.109^
 ||125.42.26.110^
 ||125.42.26.228^
 ||125.42.27.126^
@@ -726852,7 +726969,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.43.19.211^
 ||125.43.19.30^
 ||125.43.22.51^
-||125.43.224.175^
 ||125.43.225.141^
 ||125.43.225.18^
 ||125.43.227.97^
@@ -726869,6 +726985,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.43.244.81^
 ||125.43.245.151^
 ||125.43.248.171^
+||125.43.25.117^
 ||125.43.25.118^
 ||125.43.251.121^
 ||125.43.26.222^
@@ -726975,6 +727092,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.44.46.143^
 ||125.44.46.43^
 ||125.44.46.94^
+||125.44.48.38^
 ||125.44.49.157^
 ||125.44.49.37^
 ||125.44.51.4^
@@ -726988,7 +727106,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.44.56.224^
 ||125.44.56.29^
 ||125.44.56.94^
-||125.44.57.12^
 ||125.44.59.247^
 ||125.44.59.87^
 ||125.44.60.133^
@@ -727017,7 +727134,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.45.54.195^
 ||125.45.54.25^
 ||125.45.54.47^
-||125.45.55.175^
 ||125.45.55.84^
 ||125.45.56.163^
 ||125.45.56.225^
@@ -727047,6 +727163,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.45.9.182^
 ||125.45.9.21^
 ||125.45.9.68^
+||125.46.128.220^
 ||125.46.128.94^
 ||125.46.130.221^
 ||125.46.131.53^
@@ -727108,6 +727225,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.47.205.188^
 ||125.47.209.230^
 ||125.47.211.112^
+||125.47.217.80^
 ||125.47.218.189^
 ||125.47.218.42^
 ||125.47.221.39^
@@ -727161,7 +727279,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||125.47.92.67^
 ||125.47.95.120^
 ||125.59.182.15^
-||125.59.31.55^
 ||125.65.145.0^
 ||125.65.147.71^
 ||125.70.83.109^
@@ -727187,8 +727304,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||13.140.200.70^
 ||13.140.34.106^
 ||13.140.43.237^
+||13.143.234.166^
 ||13.143.247.180^
 ||13.207.76.82^
+||13.236.179.107^
 ||13.37.72.210^
 ||13.63.110.11^
 ||13.71.2.244^
@@ -727209,8 +727328,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||130.12.209.153^
 ||130.12.209.166^
 ||130.12.209.191^
+||130.12.209.86^
 ||130.12.209.92^
-||130.185.193.208^
+||130.12.209.94^
+||130.204.154.237^
 ||130.254.45.7^
 ||130.61.147.74^
 ||130.94.103.77^
@@ -727241,13 +727362,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||134.255.106.119^
 ||134.255.218.65^
 ||135.12.150.16^
+||135.181.8.162^
 ||136.0.57.36^
 ||136.113.106.136^
 ||136.233.149.66^
-||137.175.205.63^
+||136.244.64.247^
 ||137.175.75.11^
 ||137.184.145.120^
-||137.184.6.122^
 ||137.220.219.142^
 ||137.23.39.229^
 ||137.59.230.152^
@@ -727266,8 +727387,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||138.255.178.214^
 ||138.255.178.75^
 ||138.36.2.110^
+||139.135.40.171^
 ||139.135.43.49^
-||139.135.46.29^
 ||139.135.60.192^
 ||139.144.207.208^
 ||139.144.210.113^
@@ -727288,14 +727409,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||139.59.105.251^
 ||139.9.143.101^
 ||139.99.90.3^
-||14-0-204-188.static.pccw-hkt.com^
-||14.0.204.188^
 ||14.137.46.81^
 ||14.145.162.138^
 ||14.145.162.180^
 ||14.145.162.58^
 ||14.177.78.121^
 ||14.189.8.185^
+||14.192.158.78^
 ||14.20.192.96^
 ||14.20.199.208^
 ||14.20.205.193^
@@ -727331,11 +727451,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||141.0.142.237^
 ||141.0.143.61^
 ||141.11.154.61^
+||141.11.243.237^
 ||141.134.214.217^
 ||141.134.214.46^
 ||141.140.0.74^
 ||141.147.43.219^
 ||141.155.36.213^
+||141.164.48.5^
 ||141.255.162.234^
 ||141.255.162.236^
 ||141.98.10.131^
@@ -727373,7 +727495,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||144.2.90.35^
 ||144.202.28.52^
 ||144.225.109.32^
-||144.31.148.40^
 ||144.31.150.183^
 ||144.31.203.154^
 ||144.31.231.111^
@@ -727382,7 +727503,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||144.48.130.149^
 ||144.48.130.220^
 ||144.48.130.232^
-||144.48.135.104^
 ||144.52.77.169^
 ||144.52.80.52^
 ||144.52.95.18^
@@ -727436,6 +727556,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||149.106.141.136^
 ||149.245.193.89^
 ||149.245.193.90^
+||149.245.194.70^
 ||149.245.197.22^
 ||149.245.197.24^
 ||149.245.197.25^
@@ -727457,6 +727578,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||150.241.65.250^
 ||150.241.70.111^
 ||150.242.14.129^
+||150.251.112.38^
 ||150.251.112.81^
 ||150.251.113.186^
 ||150.251.113.2^
@@ -727467,6 +727589,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||150.255.33.157^
 ||150.40.98.36^
 ||150.95.27.35^
+||151.177.2.62^
 ||151.230.192.97^
 ||151.232.136.83^
 ||151.232.139.186^
@@ -727513,6 +727636,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||153.117.28.198^
 ||153.117.33.219^
 ||153.117.33.228^
+||153.117.33.249^
 ||153.117.34.237^
 ||153.117.37.17^
 ||153.117.37.242^
@@ -727527,6 +727651,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||153.117.55.176^
 ||153.117.56.29^
 ||153.117.66.116^
+||153.117.68.134^
 ||153.117.70.195^
 ||153.117.70.74^
 ||153.117.9.113^
@@ -727546,7 +727671,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||154.12.83.188^
 ||154.12.94.234^
 ||154.126.178.16^
-||154.126.184.240^
 ||154.126.186.56^
 ||154.126.186.59^
 ||154.197.69.21^
@@ -727626,9 +727750,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||156.233.235.86^
 ||156.234.168.243^
 ||156.234.168.45^
+||156.236.76.97^
 ||156.238.224.156^
 ||156.238.233.105^
 ||156.238.252.37^
+||156.239.42.225^
 ||156.245.146.170^
 ||156.246.93.111^
 ||156.246.93.156^
@@ -727653,6 +727779,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||157.7.165.132^
 ||158.179.216.62^
 ||158.220.105.179^
+||158.220.82.63^
 ||158.255.83.151^
 ||158.255.83.182^
 ||158.255.83.202^
@@ -727674,6 +727801,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||159.196.55.40^
 ||159.196.83.155^
 ||159.223.92.101^
+||159.224.83.32^
 ||159.250.122.151^
 ||159.253.120.209^
 ||159.255.13.19^
@@ -727681,6 +727809,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||159.255.30.110^
 ||159.255.30.167^
 ||159.255.9.156^
+||16.171.12.83^
 ||16.5.0.150^
 ||16.5.0.224^
 ||16.5.0.225^
@@ -727707,6 +727836,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||160.177.139.140^
 ||160.177.154.114^
 ||160.177.199.246^
+||160.177.228.82^
 ||160.177.247.19^
 ||160.177.9.151^
 ||160.177.91.211^
@@ -727725,6 +727855,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||160.250.181.124^
 ||160.250.225.79^
 ||160.30.109.25^
+||160.30.50.123^
 ||161.118.210.55^
 ||161.118.211.157^
 ||161.142.242.60^
@@ -727739,6 +727870,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||162.215.218.94^
 ||162.243.250.173^
 ||162.246.19.59^
+||162.251.94.29^
 ||162.255.251.91^
 ||162.35.243.203^
 ||162.35.243.63^
@@ -727757,6 +727889,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||163.142.77.44^
 ||163.142.78.173^
 ||163.142.78.1^
+||163.142.78.43^
 ||163.142.78.48^
 ||163.142.78.62^
 ||163.142.78.84^
@@ -727819,6 +727952,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||163.142.93.26^
 ||163.142.93.2^
 ||163.142.93.68^
+||163.142.93.70^
 ||163.142.93.7^
 ||163.142.93.81^
 ||163.142.93.95^
@@ -727832,6 +727966,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||163.142.94.23^
 ||163.142.94.34^
 ||163.142.94.40^
+||163.142.94.42^
 ||163.142.94.6^
 ||163.142.94.86^
 ||163.142.94.9^
@@ -727886,6 +728021,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||166.1.89.91^
 ||166.147.146.187^
 ||166.88.134.75^
+||166.88.36.88^
 ||167-148-195-171.sslip.io^
 ||167.148.201.191^
 ||167.17.180.101^
@@ -727907,6 +728043,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||168.195.81.51^
 ||168.205.219.63^
 ||168.220.248.106^
+||168.222.0.37^
 ||168.228.6.22^
 ||168.232.158.148^
 ||168.93.199.51^
@@ -727948,7 +728085,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||171.104.127.45^
 ||171.108.183.229^
 ||171.110.88.32^
-||171.113.226.74^
 ||171.113.227.255^
 ||171.113.229.172^
 ||171.113.230.26^
@@ -727957,6 +728093,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||171.113.233.47^
 ||171.113.236.245^
 ||171.114.225.120^
+||171.114.226.194^
 ||171.114.231.229^
 ||171.117.146.29^
 ||171.120.237.136^
@@ -727967,7 +728104,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||171.213.136.165^
 ||171.213.137.105^
 ||171.213.148.117^
-||171.213.148.99^
 ||171.213.153.224^
 ||171.213.155.238^
 ||171.213.158.122^
@@ -728002,7 +728138,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||171.221.41.6^
 ||171.34.177.228^
 ||171.36.118.144^
-||171.36.18.157^
 ||171.36.29.181^
 ||171.36.9.93^
 ||171.37.206.165^
@@ -728013,8 +728148,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||171.40.130.182^
 ||171.40.239.39^
 ||171.81.100.92^
+||171.81.102.109^
 ||171.81.95.244^
 ||171.81.96.177^
+||171.83.108.38^
 ||171.83.125.217^
 ||171.83.236.102^
 ||171.83.236.35^
@@ -728055,11 +728192,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||172.86.74.151^
 ||172.86.74.89^
 ||172.86.84.226^
-||172.86.85.39^
 ||172.86.85.96^
 ||172.86.86.49^
 ||172.86.88.189^
 ||172.93.180.99^
+||172.96.161.75^
 ||173.175.93.47^
 ||173.178.94.224^
 ||173.182.86.23^
@@ -728071,7 +728208,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||173.44.75.154^
 ||174.105.154.212^
 ||174.138.21.29^
-||174.71.237.86^
 ||175.10.24.111^
 ||175.10.24.230^
 ||175.10.24.57^
@@ -728094,7 +728230,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.106.37.46^
 ||175.107.0.17^
 ||175.107.16.92^
-||175.107.2.130^
 ||175.107.2.16^
 ||175.107.205.151^
 ||175.107.205.196^
@@ -728105,6 +728240,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.107.210.209^
 ||175.107.215.35^
 ||175.107.216.245^
+||175.107.217.58^
+||175.107.22.240^
 ||175.107.228.178^
 ||175.107.229.199^
 ||175.107.229.228^
@@ -728258,6 +728395,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.148.159.246^
 ||175.148.159.44^
 ||175.148.159.63^
+||175.148.159.71^
 ||175.148.166.198^
 ||175.148.167.155^
 ||175.148.188.179^
@@ -728301,8 +728439,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.150.51.60^
 ||175.150.71.167^
 ||175.150.73.126^
-||175.150.87.90^
-||175.150.92.98^
 ||175.151.104.143^
 ||175.151.177.19^
 ||175.151.177.210^
@@ -728364,7 +728500,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.165.67.92^
 ||175.165.73.228^
 ||175.165.74.103^
-||175.165.76.85^
 ||175.165.77.65^
 ||175.165.8.85^
 ||175.165.80.107^
@@ -728420,9 +728555,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.165.84.115^
 ||175.165.84.138^
 ||175.165.84.140^
-||175.165.84.157^
 ||175.165.84.219^
-||175.165.84.229^
 ||175.165.84.231^
 ||175.165.84.35^
 ||175.165.84.53^
@@ -728448,7 +728581,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.165.86.254^
 ||175.165.86.255^
 ||175.165.86.61^
-||175.165.86.86^
 ||175.165.87.121^
 ||175.165.87.154^
 ||175.165.87.158^
@@ -728482,7 +728614,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||175.167.87.144^
 ||175.167.87.199^
 ||175.168.193.191^
-||175.168.218.36^
 ||175.169.0.215^
 ||175.169.10.168^
 ||175.169.13.17^
@@ -728603,7 +728734,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||176.101.43.195^
 ||176.106.241.72^
 ||176.114.144.145^
-||176.119.79.164^
 ||176.12.6.42^
 ||176.120.203.230^
 ||176.122.28.26^
@@ -728791,9 +728921,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||176.77.46.141^
 ||176.90.0.152^
 ||176.90.114.114^
-||176.97.190.248^
+||176.97.212.46^
 ||176.99.100.2^
 ||176.99.112.253^
+||177.202.71.29^
 ||177.22.88.133^
 ||177.221.97.47^
 ||177.247.15.185^
@@ -728820,7 +728951,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||178.131.43.202^
 ||178.131.56.21^
 ||178.131.65.82^
-||178.131.88.18^
 ||178.131.95.168^
 ||178.132.198.200^
 ||178.135.123.182^
@@ -728895,6 +729025,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||178.210.214.48^
 ||178.211.135.170^
 ||178.22.31.214^
+||178.234.31.242^
 ||178.236.240.142^
 ||178.238.228.181^
 ||178.242.171.174^
@@ -728902,6 +729033,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||178.242.33.146^
 ||178.245.129.234^
 ||178.247.228.13^
+||178.248.3.202.ll.sta.mana.pf^
 ||178.34.124.22^
 ||178.34.177.42^
 ||178.34.183.162^
@@ -729027,6 +729159,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||180.191.42.15^
 ||180.191.49.27^
 ||180.212.167.131^
+||180.212.167.194^
 ||180.235.37.198^
 ||180.243.176.58^
 ||180.243.179.18^
@@ -729042,7 +729175,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||180.244.225.170^
 ||180.244.241.243^
 ||180.244.255.34^
-||180.244.8.137^
 ||180.244.9.232^
 ||180.244.90.220^
 ||180.245.165.94^
@@ -729077,6 +729209,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||181.129.2.18^
 ||181.143.114.106^
 ||181.143.20.60^
+||181.15.244.186^
 ||181.171.188.254^
 ||181.174.231.21^
 ||181.193.59.78^
@@ -729158,6 +729291,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.113.12.248^
 ||182.113.13.234^
 ||182.113.14.150^
+||182.113.189.139^
 ||182.113.191.78^
 ||182.113.192.177^
 ||182.113.192.223^
@@ -729197,10 +729331,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.113.209.143^
 ||182.113.212.178^
 ||182.113.212.56^
-||182.113.214.69^
 ||182.113.217.135^
 ||182.113.217.185^
 ||182.113.219.7^
+||182.113.221.123^
 ||182.113.222.146^
 ||182.113.222.50^
 ||182.113.225.172^
@@ -729335,7 +729469,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.115.232.190^
 ||182.115.65.76^
 ||182.115.72.70^
-||182.115.74.13^
 ||182.115.75.144^
 ||182.115.77.251^
 ||182.115.77.82^
@@ -729431,6 +729564,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.116.48.157^
 ||182.116.49.51^
 ||182.116.49.72^
+||182.116.50.152^
 ||182.116.51.230^
 ||182.116.51.69^
 ||182.116.52.55^
@@ -729540,6 +729674,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.117.41.168^
 ||182.117.48.160^
 ||182.117.48.95^
+||182.117.49.8^
 ||182.117.5.59^
 ||182.117.50.118^
 ||182.117.51.57^
@@ -729564,7 +729699,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.117.69.91^
 ||182.117.70.195^
 ||182.117.70.206^
-||182.117.70.32^
 ||182.117.70.38^
 ||182.117.70.56^
 ||182.117.71.204^
@@ -729592,6 +729726,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.117.77.74^
 ||182.117.77.77^
 ||182.117.78.141^
+||182.117.78.147^
 ||182.117.78.234^
 ||182.117.79.167^
 ||182.117.79.172^
@@ -729695,7 +729830,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.119.35.86^
 ||182.119.51.115^
 ||182.119.56.108^
+||182.119.57.67^
 ||182.119.58.161^
+||182.119.58.176^
 ||182.119.58.225^
 ||182.119.59.43^
 ||182.119.59.66^
@@ -729715,8 +729852,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.119.71.83^
 ||182.119.89.238^
 ||182.119.92.22^
+||182.119.94.97^
 ||182.120.11.232^
 ||182.120.12.143^
+||182.120.12.57^
 ||182.120.13.58^
 ||182.120.146.1^
 ||182.120.148.13^
@@ -729790,7 +729929,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.121.142.107^
 ||182.121.145.184^
 ||182.121.145.198^
-||182.121.145.250^
 ||182.121.146.105^
 ||182.121.146.131^
 ||182.121.146.13^
@@ -729828,7 +729966,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.121.173.227^
 ||182.121.173.87^
 ||182.121.175.13^
-||182.121.176.90^
 ||182.121.177.11^
 ||182.121.177.195^
 ||182.121.177.208^
@@ -729858,6 +729995,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.121.213.249^
 ||182.121.216.203^
 ||182.121.217.80^
+||182.121.218.56^
 ||182.121.22.117^
 ||182.121.221.188^
 ||182.121.221.214^
@@ -729867,6 +730005,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.121.227.27^
 ||182.121.227.48^
 ||182.121.228.95^
+||182.121.229.12^
 ||182.121.229.46^
 ||182.121.230.75^
 ||182.121.231.195^
@@ -729897,6 +730036,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.121.45.158^
 ||182.121.46.93^
 ||182.121.47.144^
+||182.121.47.73^
 ||182.121.56.52^
 ||182.121.57.244^
 ||182.121.58.197^
@@ -729912,6 +730052,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.121.73.26^
 ||182.121.74.146^
 ||182.121.78.121^
+||182.121.78.9^
 ||182.121.8.77^
 ||182.121.81.25^
 ||182.121.81.61^
@@ -730028,6 +730169,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.124.187.14^
 ||182.124.19.237^
 ||182.124.191.127^
+||182.124.193.79^
 ||182.124.194.243^
 ||182.124.202.219^
 ||182.124.205.27^
@@ -730040,6 +730182,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.124.250.107^
 ||182.124.250.216^
 ||182.124.29.199^
+||182.124.32.91^
 ||182.124.40.197^
 ||182.124.45.159^
 ||182.124.72.63^
@@ -730053,7 +730196,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.126.100.109^
 ||182.126.101.120^
 ||182.126.101.3^
-||182.126.102.26^
 ||182.126.103.176^
 ||182.126.103.91^
 ||182.126.105.84^
@@ -730128,6 +730270,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.126.227.65^
 ||182.126.240.128^
 ||182.126.240.218^
+||182.126.241.115^
 ||182.126.241.13^
 ||182.126.241.161^
 ||182.126.241.26^
@@ -730148,7 +730291,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.126.249.127^
 ||182.126.249.231^
 ||182.126.249.24^
-||182.126.249.69^
 ||182.126.250.3^
 ||182.126.32.23^
 ||182.126.41.95^
@@ -730222,6 +730364,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.127.108.252^
 ||182.127.108.38^
 ||182.127.108.71^
+||182.127.109.105^
 ||182.127.109.170^
 ||182.127.110.188^
 ||182.127.110.4^
@@ -730236,7 +730379,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.127.112.166^
 ||182.127.113.181^
 ||182.127.114.101^
-||182.127.114.159^
 ||182.127.114.224^
 ||182.127.115.80^
 ||182.127.120.181^
@@ -730326,7 +730468,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.127.37.8^
 ||182.127.38.21^
 ||182.127.4.126^
-||182.127.4.31^
 ||182.127.40.35^
 ||182.127.41.21^
 ||182.127.41.38^
@@ -730348,6 +730489,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.127.64.166^
 ||182.127.64.233^
 ||182.127.68.131^
+||182.127.68.157^
 ||182.127.68.21^
 ||182.127.68.22^
 ||182.127.69.150^
@@ -730414,7 +730556,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.183.171.68^
 ||182.183.189.30^
 ||182.183.21.115^
-||182.183.25.199^
 ||182.184.61.121^
 ||182.184.63.93^
 ||182.191.69.89^
@@ -730474,7 +730615,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||182.73.129.30^
 ||182.76.43.169^
 ||182.88.162.180^
-||182.90.198.254^
 ||182.90.70.196^
 ||182.92.99.95^
 ||182.93.83.124^
@@ -730504,7 +730644,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||183.13.142.216^
 ||183.150.16.146^
 ||183.151.116.108^
-||183.151.130.98^
 ||183.151.134.251^
 ||183.151.168.116^
 ||183.151.174.191^
@@ -730541,6 +730680,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||183.35.50.101^
 ||183.35.50.123^
 ||183.35.50.12^
+||183.35.50.131^
 ||183.35.50.13^
 ||183.35.50.140^
 ||183.35.50.154^
@@ -730593,6 +730733,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||185.12.78.161^
 ||185.130.235.107^
 ||185.130.46.76^
+||185.130.47.74^
 ||185.133.214.138^
 ||185.136.205.173^
 ||185.137.62.72^
@@ -730609,6 +730750,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||185.152.219.150^
 ||185.161.70.43^
 ||185.162.140.233^
+||185.163.204.100^
 ||185.166.153.194^
 ||185.166.155.141^
 ||185.166.155.180^
@@ -730623,8 +730765,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||185.189.0.131^
 ||185.189.0.132^
 ||185.189.0.133^
+||185.190.20.228^
 ||185.191.89.120^
 ||185.191.89.122^
+||185.194.189.32^
 ||185.198.58.153^
 ||185.20.19.72^
 ||185.205.194.15^
@@ -730651,10 +730795,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||185.236.25.206^
 ||185.236.46.120^
 ||185.239.57.147^
+||185.240.150.151^
 ||185.241.211.103^
 ||185.242.3.238^
 ||185.242.3.5^
-||185.242.3.87^
 ||185.242.3.8^
 ||185.246.118.8^
 ||185.248.14.212^
@@ -730665,7 +730809,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||185.29.10.35^
 ||185.29.10.68^
 ||185.29.9.117^
-||185.29.9.17^
 ||185.29.9.42^
 ||185.32.179.229^
 ||185.34.101.137^
@@ -730736,8 +730879,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||188.173.136.155^
 ||188.175.134.62^
 ||188.187.91.186^
+||188.190.9.150^
 ||188.191.73.227^
 ||188.214.34.20^
+||188.220.171.223^
 ||188.225.2.32^
 ||188.233.106.165^
 ||188.233.55.80^
@@ -730747,6 +730892,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||188.243.232.136^
 ||188.243.36.33^
 ||188.246.178.42^
+||188.246.248.78^
 ||188.253.28.5^
 ||188.30.51.56^
 ||188.38.158.163^
@@ -730784,23 +730930,28 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||190.109.227.236^
 ||190.109.227.237^
 ||190.109.227.240^
+||190.109.227.50^
 ||190.109.227.65^
 ||190.109.227.85^
 ||190.109.227.89^
 ||190.109.227.98^
 ||190.109.228.110^
 ||190.109.228.131^
-||190.109.228.251^
 ||190.109.228.97^
 ||190.109.240.131^
 ||190.109.240.45^
 ||190.109.240.69^
 ||190.109.241.25^
+||190.109.244.17^
 ||190.109.248.124^
+||190.109.248.228^
+||190.109.248.239^
 ||190.109.250.183^
+||190.109.250.6^
 ||190.109.254.194^
 ||190.109.254.203^
 ||190.109.254.204^
+||190.109.254.212^
 ||190.109.254.231^
 ||190.111.112.94^
 ||190.113.124.155^
@@ -730814,7 +730965,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||190.196.253.101^
 ||190.196.253.104^
 ||190.196.253.120^
-||190.196.253.2^
 ||190.196.253.39^
 ||190.196.253.49^
 ||190.196.253.65^
@@ -730829,7 +730979,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||191.217.250.238^
 ||191.217.250.87^
 ||191.243.174.35^
-||191.36.146.8^
 ||191.44.112.76^
 ||191.44.114.74^
 ||191.44.66.129^
@@ -730842,6 +730991,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||192.162.199.249^
 ||192.176.50.190^
 ||192.187.118.180^
+||192.210.215.169^
 ||192.210.229.242^
 ||192.227.210.190^
 ||192.227.219.70^
@@ -730849,7 +730999,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||192.229.81.139^
 ||192.236.157.68^
 ||192.236.172.35^
-||192.236.217.110^
 ||192.236.217.72^
 ||192.236.217.82^
 ||192.252.181.68^
@@ -730896,7 +731045,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||193.233.75.14^
 ||193.233.75.28^
 ||193.24.211.232^
-||193.243.147.115^
 ||193.248.186.21^
 ||193.25.217.89^
 ||193.26.115.64^
@@ -730924,6 +731072,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||194.238.29.124^
 ||194.26.220.134^
 ||194.26.220.214^
+||194.33.42.173^
 ||194.35.120.124^
 ||194.41.112.119^
 ||194.50.16.15^
@@ -730937,6 +731086,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||195.103.203.106^
 ||195.133.88.22^
 ||195.133.9.116^
+||195.158.88.156^
 ||195.158.90.40^
 ||195.165.182.55^
 ||195.177.94.108^
@@ -731026,7 +731176,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||196.217.116.36^
 ||196.217.5.142^
 ||196.217.59.193^
-||196.219.119.42^
 ||196.221.145.214^
 ||196.251.102.157^
 ||196.251.102.210^
@@ -731062,7 +731211,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||197.232.45.36^
 ||197.232.51.163^
 ||197.249.22.49^
-||197.255.229.88^
 ||197.91.184.99^
 ||198.12.126.180^
 ||198.12.126.186^
@@ -731073,7 +731221,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||198.2.110.105^
 ||198.2.85.207^
 ||198.20.153.28^
-||198.23.144.123^
 ||198.23.144.23^
 ||198.23.150.2^
 ||198.23.177.220^
@@ -731099,6 +731246,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||1minecraft.net^
 ||1pcsa.nu^
 ||1rvrental.com^
+||1trues.com^
 ||1wvfp73huh.ufs.sh^
 ||2.136.203.189^
 ||2.136.63.232^
@@ -731116,7 +731264,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||2.187.36.108^
 ||2.187.98.47^
 ||2.188.174.35^
+||2.189.142.13^
 ||2.189.142.48^
+||2.192.240.70^
 ||2.24.173.111^
 ||2.249.168.187^
 ||2.249.90.120^
@@ -731129,6 +731279,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||2.26.172.240^
 ||2.26.225.232^
 ||2.26.252.209^
+||2.26.252.218^
 ||2.26.252.72^
 ||2.26.52.178^
 ||2.27.14.196^
@@ -731185,7 +731336,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||201.110.91.207^
 ||201.110.99.103^
 ||201.159.91.2^
-||201.182.25.51^
 ||201.184.231.250^
 ||201.203.101.30^
 ||201.220.141.110^
@@ -731238,7 +731388,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||202.4.101.78^
 ||202.4.196.122^
 ||202.40.178.238^
-||202.47.46.183^
 ||202.47.50.9^
 ||202.47.52.24^
 ||202.47.54.175^
@@ -731266,6 +731415,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||203.121.236.145^
 ||203.128.24.233^
 ||203.159.90.39^
+||203.159.90.96^
 ||203.160.9.182^
 ||203.161.41.148^
 ||203.177.177.85^
@@ -731273,7 +731423,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||203.177.251.31^
 ||203.177.28.149^
 ||203.18.158.143^
-||203.187.227.112^
 ||203.190.54.34^
 ||203.192.211.119^
 ||203.193.167.117^
@@ -731304,7 +731453,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||204.44.93.119^
 ||204.44.93.69^
 ||204.44.93.71^
-||204.44.93.77^
 ||204.44.93.81^
 ||204.76.203.170^
 ||205.166.28.193^
@@ -731321,6 +731469,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||206.245.152.124^
 ||206.72.195.216^
 ||207.148.109.181^
+||207.180.226.182^
 ||207.188.90.227^
 ||207.189.4.110^
 ||207.244.234.243^
@@ -731343,6 +731492,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||209.141.53.139^
 ||209.145.51.44^
 ||209.145.52.52^
+||209.151.147.228^
 ||209.159.148.186^
 ||209.162.229.229^
 ||209.171.110.216^
@@ -731353,6 +731503,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||209.54.101.171^
 ||209.54.102.168^
 ||209.54.103.153^
+||209.94.61.161^
 ||209.99.144.14^
 ||209.99.184.98^
 ||209.99.187.102^
@@ -731380,7 +731531,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||210.208.111.74^
 ||210.208.116.107^
 ||210.245.164.75^
-||210.4.75.110^
 ||210.4.75.41^
 ||210.57.226.6^
 ||210.97.100.192^
@@ -731396,7 +731546,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||211.21.108.140^
 ||211.219.49.173^
 ||211.230.3.71^
-||211.47.121.143^
 ||211.93.92.3^
 ||212.107.229.23^
 ||212.107.232.167^
@@ -731411,7 +731560,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||212.193.3.61^
 ||212.193.31.121^
 ||212.2.32.130^
-||212.2.35.14^
 ||212.200.106.94^
 ||212.22.82.78^
 ||212.224.107.246^
@@ -731442,6 +731590,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||213.47.243.57^
 ||213.5.19.99^
 ||213.5.194.56^
+||213.6.101.83^
 ||213.6.196.230^
 ||213.6.74.138^
 ||213.64.230.238^
@@ -731570,7 +731719,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||217.60.78.17^
 ||217.60.78.186^
 ||217.60.97.40^
-||217.64.135.181^
 ||217.64.96.209^
 ||217.8.202.174^
 ||217.92.214.15^
@@ -731622,7 +731770,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||218.58.11.142^
 ||218.59.13.225^
 ||218.59.14.244^
-||218.60.130.229^
 ||218.60.176.42^
 ||218.60.183.2^
 ||218.60.253.220^
@@ -731712,6 +731859,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||219.155.203.196^
 ||219.155.203.220^
 ||219.155.203.251^
+||219.155.208.100^
+||219.155.208.109^
 ||219.155.208.111^
 ||219.155.208.166^
 ||219.155.208.94^
@@ -731834,6 +731983,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||219.156.62.150^
 ||219.156.62.20^
 ||219.156.63.39^
+||219.156.64.130^
 ||219.156.87.59^
 ||219.156.88.43^
 ||219.156.92.2^
@@ -731885,7 +732035,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||219.157.20.217^
 ||219.157.20.98^
 ||219.157.201.115^
-||219.157.201.128^
 ||219.157.202.9^
 ||219.157.208.27^
 ||219.157.21.128^
@@ -732072,6 +732221,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.1.108.79^
 ||221.1.110.140^
 ||221.1.147.102^
+||221.1.158.250^
 ||221.1.224.94^
 ||221.1.225.141^
 ||221.1.225.17^
@@ -732108,7 +732258,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.13.248.204^
 ||221.13.250.188^
 ||221.14.105.64^
-||221.14.107.177^
+||221.14.110.9^
 ||221.14.12.107^
 ||221.14.12.133^
 ||221.14.12.198^
@@ -732152,6 +732302,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.14.53.249^
 ||221.14.53.53^
 ||221.14.84.60^
+||221.14.85.145^
 ||221.14.86.235^
 ||221.14.87.129^
 ||221.143.49.222^
@@ -732159,6 +732310,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.15.10.53^
 ||221.15.10.90^
 ||221.15.11.139^
+||221.15.11.150^
 ||221.15.11.160^
 ||221.15.11.209^
 ||221.15.11.210^
@@ -732221,6 +732373,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.15.190.27^
 ||221.15.190.80^
 ||221.15.191.188^
+||221.15.191.203^
 ||221.15.191.97^
 ||221.15.192.240^
 ||221.15.193.235^
@@ -732256,7 +732409,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.15.255.59^
 ||221.15.3.222^
 ||221.15.4.173^
-||221.15.4.210^
 ||221.15.4.47^
 ||221.15.5.136^
 ||221.15.5.174^
@@ -732296,6 +732448,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.194.101.254^
 ||221.199.194.129^
 ||221.199.194.186^
+||221.199.194.220^
 ||221.199.194.241^
 ||221.2.185.236^
 ||221.200.208.161^
@@ -732313,6 +732466,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||221.200.223.100^
 ||221.200.223.110^
 ||221.200.39.17^
+||221.202.107.148^
 ||221.202.107.173^
 ||221.202.107.18^
 ||221.202.107.220^
@@ -732371,7 +732525,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.124.42.9^
 ||222.124.52.137^
 ||222.124.53.235^
-||222.124.53.60^
 ||222.124.55.6^
 ||222.124.59.147^
 ||222.124.64.227^
@@ -732402,6 +732555,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.127.49.242^
 ||222.127.50.102^
 ||222.127.50.108^
+||222.127.52.229^
 ||222.127.53.189^
 ||222.127.54.84^
 ||222.127.55.224^
@@ -732456,6 +732610,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.136.143.162^
 ||222.136.145.78^
 ||222.136.147.247^
+||222.136.150.27^
 ||222.136.168.136^
 ||222.136.20.17^
 ||222.136.20.242^
@@ -732465,6 +732620,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.136.231.249^
 ||222.136.46.3^
 ||222.136.49.200^
+||222.136.51.44^
 ||222.136.53.140^
 ||222.136.81.183^
 ||222.137.0.101^
@@ -732491,7 +732647,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.137.143.231^
 ||222.137.143.236^
 ||222.137.144.228^
-||222.137.145.145^
 ||222.137.145.192^
 ||222.137.145.23^
 ||222.137.145.250^
@@ -732530,6 +732685,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.137.233.16^
 ||222.137.24.225^
 ||222.137.249.112^
+||222.137.25.0^
 ||222.137.250.118^
 ||222.137.250.123^
 ||222.137.250.162^
@@ -732548,7 +732704,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.137.76.46^
 ||222.137.77.134^
 ||222.137.77.98^
-||222.137.78.6^
 ||222.137.83.238^
 ||222.137.83.78^
 ||222.137.85.203^
@@ -732560,6 +732715,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.137.93.208^
 ||222.137.93.52^
 ||222.137.95.213^
+||222.137.95.214^
 ||222.137.95.49^
 ||222.137.96.10^
 ||222.137.97.203^
@@ -732618,7 +732774,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.138.206.16^
 ||222.138.206.214^
 ||222.138.207.112^
-||222.138.207.123^
 ||222.138.212.163^
 ||222.138.212.178^
 ||222.138.212.189^
@@ -732631,7 +732786,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.138.215.241^
 ||222.138.216.248^
 ||222.138.218.247^
-||222.138.218.44^
 ||222.138.232.48^
 ||222.138.232.82^
 ||222.138.233.115^
@@ -732779,6 +732933,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.141.120.242^
 ||222.141.120.45^
 ||222.141.120.76^
+||222.141.122.108^
 ||222.141.122.254^
 ||222.141.122.43^
 ||222.141.122.53^
@@ -732793,6 +732948,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.141.134.219^
 ||222.141.135.181^
 ||222.141.135.96^
+||222.141.136.183^
 ||222.141.136.78^
 ||222.141.136.89^
 ||222.141.137.77^
@@ -732851,7 +733007,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.141.75.218^
 ||222.141.75.254^
 ||222.141.75.71^
-||222.141.76.173^
 ||222.141.76.198^
 ||222.141.79.13^
 ||222.141.79.86^
@@ -732901,7 +733056,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.142.246.30^
 ||222.142.246.72^
 ||222.142.246.87^
-||222.142.247.141^
 ||222.142.247.161^
 ||222.142.247.246^
 ||222.142.247.47^
@@ -732927,7 +733081,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.142.255.176^
 ||222.142.68.134^
 ||222.142.68.69^
-||222.142.73.243^
 ||222.142.77.70^
 ||222.142.78.93^
 ||222.142.93.169^
@@ -732937,6 +733090,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.160.232.180^
 ||222.161.31.140^
 ||222.164.194.35.bc.googleusercontent.com^
+||222.166.136.58^
 ||222.168.180.83^
 ||222.173.239.186^
 ||222.184.195.150^
@@ -732986,7 +733140,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||222.246.23.235^
 ||222.246.40.20^
 ||222.246.41.32^
-||222.246.41.42^
 ||222.246.43.194^
 ||222.246.43.55^
 ||222.252.31.94^
@@ -733013,12 +733166,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||223.123.34.238^
 ||223.123.34.244^
 ||223.123.34.247^
+||223.123.34.45^
 ||223.123.42.235^
-||223.123.43.133^
-||223.123.43.247^
 ||223.123.43.3^
 ||223.123.43.47^
-||223.123.43.5^
 ||223.123.44.119^
 ||223.123.47.164^
 ||223.123.47.230^
@@ -733044,7 +733195,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||223.221.197.16^
 ||223.221.64.35^
 ||223.29.233.230^
-||223.29.233.41^
 ||223.82.83.143^
 ||22lp1.784bcct.life^
 ||23.132.164.13^
@@ -733060,7 +733210,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||23.160.56.223^
 ||23.172.112.215^
 ||23.19.231.52^
-||23.242.193.144^
 ||23.247.168.32^
 ||23.248.230.209^
 ||23.252.123.134^
@@ -733085,7 +733234,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||24.54.74.176^
 ||24.54.74.184^
 ||24.54.94.247^
-||24.54.95.49^
 ||24.75.165.67^
 ||264108.xyz^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
@@ -733200,8 +733348,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.203.183.238^
 ||27.203.227.124^
 ||27.203.230.103^
+||27.204.192.124^
 ||27.204.192.172^
 ||27.204.192.245^
+||27.204.192.88^
 ||27.204.193.209^
 ||27.204.193.238^
 ||27.204.193.8^
@@ -733281,7 +733431,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.207.222.65^
 ||27.207.224.164^
 ||27.207.224.242^
-||27.207.224.71^
 ||27.207.225.121^
 ||27.207.225.33^
 ||27.207.228.107^
@@ -733313,11 +733462,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.208.88.230^
 ||27.209.151.185^
 ||27.209.152.249^
-||27.209.171.43^
 ||27.209.84.150^
 ||27.21.24.136^
 ||27.21.24.24^
 ||27.21.25.15^
+||27.21.27.149^
 ||27.21.28.179^
 ||27.21.29.8^
 ||27.21.30.139^
@@ -733434,6 +733583,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.215.50.122^
 ||27.215.50.126^
 ||27.215.50.151^
+||27.215.50.164^
 ||27.215.50.218^
 ||27.215.50.41^
 ||27.215.51.161^
@@ -733442,6 +733592,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.215.52.52^
 ||27.215.53.47^
 ||27.215.54.15^
+||27.215.54.28^
 ||27.215.55.107^
 ||27.215.77.21^
 ||27.215.78.164^
@@ -733459,6 +733610,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.215.84.50^
 ||27.215.86.174^
 ||27.215.86.91^
+||27.215.87.122^
 ||27.215.87.131^
 ||27.215.89.229^
 ||27.215.9.11^
@@ -733498,6 +733650,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.220.125.104^
 ||27.220.190.227^
 ||27.220.208.47^
+||27.220.209.24^
 ||27.220.213.206^
 ||27.220.221.119^
 ||27.220.241.66^
@@ -733530,6 +733683,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.24.40.95^
 ||27.24.81.141^
 ||27.24.87.31^
+||27.24.91.100^
 ||27.25.71.38^
 ||27.28.97.96^
 ||27.28.99.89^
@@ -733564,6 +733718,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.37.102.200^
 ||27.37.102.221^
 ||27.37.102.232^
+||27.37.102.30^
 ||27.37.102.95^
 ||27.37.103.172^
 ||27.37.103.18^
@@ -733586,7 +733741,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.37.226.182^
 ||27.37.226.195^
 ||27.37.226.248^
-||27.37.226.47^
 ||27.37.226.89^
 ||27.37.227.103^
 ||27.37.227.207^
@@ -733729,9 +733883,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.44.147.26^
 ||27.44.147.28^
 ||27.44.147.45^
-||27.44.147.55^
 ||27.44.147.63^
-||27.44.147.65^
 ||27.44.147.68^
 ||27.44.147.70^
 ||27.44.147.72^
@@ -733748,7 +733900,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||27.8.115.76^
 ||27.8.137.80^
 ||27.8.182.113^
-||27.96.93.32^
 ||28ac1a-47fe-97aa9fa-081953438-583a20e8.brackendell.cc^
 ||297-47d1-852d-0f1a190c45.garbagestress.cc^
 ||2cfc0222.salamanderprocessing.pages.dev^
@@ -733756,6 +733907,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||2glossy.com^
 ||2goelectricity.cloud^
 ||2homebrews.com^
+||2norn6o7s288t.s3.ap-south-1.amazonaws.com^
 ||2qqqqq.oss-cn-hongkong.aliyuncs.com^
 ||31.129.10.1^
 ||31.129.2.46^
@@ -733775,6 +733927,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||31.186.54.111^
 ||31.220.163.1^
 ||31.220.3.140^
+||31.23.173.166^
 ||31.23.210.184^
 ||31.23.60.120^
 ||31.25.239.6^
@@ -733783,6 +733936,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||31.40.204.114^
 ||31.40.204.131^
 ||31.40.204.4^
+||31.42.124.6^
 ||31.42.177.185^
 ||31.47.103.116^
 ||31.47.103.52^
@@ -733807,6 +733961,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||31.76.101.174^
 ||31.76.240.150^
 ||31.76.241.46^
+||31.76.252.210^
 ||31.76.252.97^
 ||31.76.61.78^
 ||31.76.94.111^
@@ -733858,6 +734013,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||36.251.33.146^
 ||36.255.97.170^
 ||36.255.97.195^
+||36.255.97.219^
 ||36.255.97.66^
 ||36.255.97.68^
 ||36.26.144.213^
@@ -733872,10 +734028,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||36.32.74.100^
 ||36.33.254.163^
 ||36.34.47.164^
-||36.34.67.136^
 ||36.35.72.255^
 ||36.35.77.49^
 ||36.36.197.26^
+||36.39.206.21^
 ||36.39.206.31^
 ||36.48.115.29^
 ||36.48.58.72^
@@ -733913,7 +734069,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||36.69.85.175^
 ||36.69.85.18^
 ||36.69.86.27^
-||36.69.88.198^
 ||36.69.88.61^
 ||36.69.91.169^
 ||36.69.92.147^
@@ -733933,7 +734088,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||36.70.229.108^
 ||36.70.231.123^
 ||36.70.235.26^
-||36.70.238.138^
 ||36.70.239.70^
 ||36.70.43.23^
 ||36.70.64.151^
@@ -734007,6 +734161,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||37.220.123.125^
 ||37.221.79.128^
 ||37.221.79.4^
+||37.221.79.58^
 ||37.221.92.163^
 ||37.233.63.185^
 ||37.252.66.188^
@@ -734080,6 +734235,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||38.46.15.204^
 ||38.46.15.205^
 ||38.46.31.127^
+||38.47.124.95^
 ||38.48.60.100^
 ||38.49.217.69^
 ||38.52.185.185^
@@ -734205,7 +734361,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||39.72.83.91^
 ||39.73.110.47^
 ||39.73.144.63^
-||39.73.205.54^
 ||39.73.206.118^
 ||39.73.249.138^
 ||39.74.101.68^
@@ -734244,6 +734399,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||39.74.86.198^
 ||39.74.88.250^
 ||39.74.89.143^
+||39.74.91.28^
 ||39.74.91.73^
 ||39.75.161.67^
 ||39.76.134.245^
@@ -734269,6 +734425,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||39.79.148.123^
 ||39.79.149.74^
 ||39.79.155.243^
+||39.79.22.125^
 ||39.79.235.13^
 ||39.79.235.44^
 ||39.79.57.9^
@@ -734286,6 +734443,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||39.80.60.21^
 ||39.81.176.9^
 ||39.81.181.170^
+||39.81.191.136^
 ||39.81.210.159^
 ||39.81.216.198^
 ||39.81.228.230^
@@ -734316,7 +734474,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||39.88.129.230^
 ||39.88.135.225^
 ||39.88.162.57^
-||39.88.2.110^
 ||39.88.227.19^
 ||39.88.253.41^
 ||39.88.70.223^
@@ -734442,7 +734599,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||41.77.74.90^
 ||41.78.75.186^
 ||41.84.232.245^
-||41.84.232.67^
 ||41.84.237.53^
 ||41.84.238.165^
 ||41.87.80.123^
@@ -734492,6 +734648,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.178.142.219^
 ||42.178.147.118^
 ||42.178.147.168^
+||42.178.153.28^
 ||42.178.168.184^
 ||42.178.169.192^
 ||42.178.171.20^
@@ -734554,7 +734711,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.180.85.86^
 ||42.180.92.154^
 ||42.180.94.135^
-||42.224.0.83^
 ||42.224.0.89^
 ||42.224.1.131^
 ||42.224.10.16^
@@ -734620,6 +734776,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.224.171.95^
 ||42.224.172.13^
 ||42.224.172.163^
+||42.224.172.75^
 ||42.224.173.47^
 ||42.224.174.143^
 ||42.224.174.209^
@@ -734636,6 +734793,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.224.192.91^
 ||42.224.193.22^
 ||42.224.194.138^
+||42.224.194.200^
 ||42.224.194.23^
 ||42.224.194.98^
 ||42.224.195.187^
@@ -734644,6 +734802,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.224.196.215^
 ||42.224.196.233^
 ||42.224.196.61^
+||42.224.197.13^
 ||42.224.198.127^
 ||42.224.198.3^
 ||42.224.199.236^
@@ -734739,6 +734898,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.225.229.142^
 ||42.225.230.76^
 ||42.225.231.138^
+||42.225.231.68^
 ||42.225.240.121^
 ||42.225.241.115^
 ||42.225.241.49^
@@ -734759,12 +734919,12 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.226.210.198^
 ||42.226.210.87^
 ||42.226.213.128^
-||42.226.214.128^
 ||42.226.214.232^
 ||42.226.216.100^
 ||42.226.217.207^
 ||42.226.219.186^
 ||42.226.223.182^
+||42.226.226.73^
 ||42.226.231.145^
 ||42.226.232.170^
 ||42.226.236.209^
@@ -734772,7 +734932,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.226.237.31^
 ||42.226.64.166^
 ||42.226.65.18^
-||42.226.65.222^
 ||42.226.66.100^
 ||42.226.66.178^
 ||42.226.66.182^
@@ -734800,6 +734959,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.226.76.167^
 ||42.226.76.225^
 ||42.226.78.24^
+||42.226.79.203^
 ||42.226.79.210^
 ||42.226.88.167^
 ||42.226.88.214^
@@ -734896,7 +735056,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.228.124.50^
 ||42.228.126.47^
 ||42.228.127.105^
-||42.228.127.53^
 ||42.228.144.97^
 ||42.228.187.84^
 ||42.228.190.132^
@@ -734934,6 +735093,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.228.32.100^
 ||42.228.32.191^
 ||42.228.33.3^
+||42.228.34.164^
 ||42.228.36.177^
 ||42.228.36.19^
 ||42.228.36.96^
@@ -734942,7 +735102,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.228.37.173^
 ||42.228.38.186^
 ||42.228.38.230^
-||42.228.39.193^
 ||42.228.40.6^
 ||42.228.41.178^
 ||42.228.41.77^
@@ -735033,6 +735192,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.230.35.138^
 ||42.230.35.239^
 ||42.230.36.234^
+||42.230.37.159^
 ||42.230.37.21^
 ||42.230.38.184^
 ||42.230.38.212^
@@ -735071,6 +735231,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.230.54.79^
 ||42.230.55.194^
 ||42.230.55.94^
+||42.230.69.206^
 ||42.230.69.42^
 ||42.230.70.185^
 ||42.231.104.100^
@@ -735086,6 +735247,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.231.174.3^
 ||42.231.184.48^
 ||42.231.185.132^
+||42.231.185.203^
 ||42.231.185.240^
 ||42.231.185.47^
 ||42.231.187.27^
@@ -735100,6 +735262,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.231.213.160^
 ||42.231.215.119^
 ||42.231.215.138^
+||42.231.221.218^
 ||42.231.222.148^
 ||42.231.224.30^
 ||42.231.225.209^
@@ -735130,8 +735293,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.231.71.183^
 ||42.231.71.197^
 ||42.231.72.247^
-||42.231.73.143^
-||42.231.73.79^
 ||42.231.76.236^
 ||42.231.76.54^
 ||42.231.77.190^
@@ -735190,7 +735351,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.232.234.219^
 ||42.232.234.58^
 ||42.232.234.5^
-||42.232.234.77^
 ||42.232.235.133^
 ||42.232.235.138^
 ||42.232.235.14^
@@ -735230,6 +735390,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.233.106.88^
 ||42.233.107.37^
 ||42.233.135.239^
+||42.233.140.178^
 ||42.233.144.11^
 ||42.233.144.133^
 ||42.233.146.195^
@@ -735251,6 +735412,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.234.101.169^
 ||42.234.101.235^
 ||42.234.101.86^
+||42.234.102.179^
 ||42.234.102.41^
 ||42.234.102.47^
 ||42.234.116.73^
@@ -735319,6 +735481,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.235.141.158^
 ||42.235.142.158^
 ||42.235.143.250^
+||42.235.146.0^
 ||42.235.146.168^
 ||42.235.148.209^
 ||42.235.151.40^
@@ -735469,7 +735632,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.238.241.44^
 ||42.238.242.2^
 ||42.238.243.197^
-||42.238.245.75^
 ||42.238.246.42^
 ||42.238.246.87^
 ||42.238.247.27^
@@ -735528,7 +735690,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.239.189.219^
 ||42.239.189.55^
 ||42.239.189.6^
-||42.239.189.92^
 ||42.239.189.98^
 ||42.239.190.225^
 ||42.239.190.228^
@@ -735674,7 +735835,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.53.12.33^
 ||42.53.122.130^
 ||42.53.124.21^
-||42.53.185.196^
 ||42.53.187.100^
 ||42.53.2.197^
 ||42.53.2.94^
@@ -735707,7 +735867,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.55.13.214^
 ||42.55.13.84^
 ||42.55.138.107^
-||42.55.142.110^
 ||42.55.16.112^
 ||42.55.16.121^
 ||42.55.17.101^
@@ -735812,7 +735971,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.59.113.38^
 ||42.59.114.130^
 ||42.59.114.173^
-||42.59.115.239^
 ||42.59.115.48^
 ||42.59.115.82^
 ||42.59.237.14^
@@ -735823,7 +735981,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.59.74.226^
 ||42.59.90.183^
 ||42.6.101.155^
-||42.6.143.173^
 ||42.6.163.156^
 ||42.6.201.210^
 ||42.6.203.170^
@@ -735913,7 +736070,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||42.87.145.61^
 ||42.87.161.155^
 ||42.87.170.153^
-||42.87.170.211^
 ||42.87.189.3^
 ||42.87.210.20^
 ||42.87.221.2^
@@ -735936,6 +736092,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||43.161.243.73^
 ||43.163.227.71^
 ||43.167.177.224^
+||43.173.27.204^
 ||43.224.0.5^
 ||43.226.39.44^
 ||43.228.157.37^
@@ -735958,7 +736115,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||44.210.140.205^
 ||45.11.59.150^
 ||45.112.126.123^
-||45.115.254.68^
 ||45.115.254.91^
 ||45.115.26.22^
 ||45.115.26.23^
@@ -736004,9 +736160,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||45.137.201.81^
 ||45.137.70.17^
 ||45.138.12.88^
+||45.139.226.176^
 ||45.141.117.173^
 ||45.141.117.246^
-||45.141.21.100^
 ||45.144.214.148^
 ||45.144.52.239^
 ||45.145.166.84^
@@ -736019,7 +736175,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||45.151.122.34^
 ||45.152.167.167^
 ||45.152.202.189^
+||45.152.65.39^
 ||45.153.34.108^
+||45.153.34.113^
 ||45.153.34.166^
 ||45.153.34.16^
 ||45.153.34.18^
@@ -736042,6 +736200,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||45.158.116.121^
 ||45.158.199.240^
 ||45.158.199.24^
+||45.163.70.128^
 ||45.163.85.239^
 ||45.163.86.184^
 ||45.165.172.92^
@@ -736054,6 +736213,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||45.171.177.193^
 ||45.172.218.181^
 ||45.172.218.85^
+||45.173.12.30^
 ||45.174.0.26^
 ||45.175.20.164^
 ||45.177.32.104^
@@ -736119,7 +736279,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||45.251.240.174^
 ||45.32.215.222^
 ||45.39.198.18^
-||45.39.84.142^
 ||45.48.226.174^
 ||45.5.88.205^
 ||45.59.126.83^
@@ -736147,6 +736306,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||45.81.252.149^
 ||45.83.28.127^
 ||45.86.245.39^
+||45.86.64.187^
 ||45.86.68.34^
 ||45.86.68.64^
 ||45.87.174.8^
@@ -736207,6 +736367,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||46.209.88.218^
 ||46.216.199.241^
 ||46.224.166.188^
+||46.227.27.8^
 ||46.23.178.177^
 ||46.231.35.22^
 ||46.233.237.237^
@@ -736287,18 +736448,17 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||47.237.135.192^
 ||47.237.135.226^
 ||47.237.153.80^
-||47.237.167.249^
 ||47.237.190.29^
 ||47.237.92.224^
 ||47.242.148.70^
 ||47.242.16.134^
+||47.243.29.3^
 ||47.245.111.51^
 ||47.245.84.42^
 ||47.245.89.183^
 ||47.245.90.205^
 ||47.245.99.183^
 ||47.253.95.72^
-||47.49.114.179^
 ||47.50.169.82^
 ||47.62.191.49^
 ||47.76.159.198^
@@ -736326,6 +736486,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||48.102.206.68^
 ||48qi31o7wrj9i.s3.ap-south-1.amazonaws.com^
 ||49.130.32.18^
+||49.204.232.47^
 ||49.205.173.192^
 ||49.232.126.36^
 ||49.232.141.174^
@@ -736347,6 +736508,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||4flng-filedrive.sbs^
 ||4k4iard.tupek.store^
 ||4seasonsfloor.screenconnect.com^
+||5.104.73.210^
 ||5.11.180.251^
 ||5.11.220.88^
 ||5.134.252.216^
@@ -736362,6 +736524,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||5.165.228.242^
 ||5.165.233.43^
 ||5.165.8.124^
+||5.165.81.133^
 ||5.165.98.235^
 ||5.166.131.245^
 ||5.166.33.157^
@@ -736430,9 +736593,12 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||51.255.46.245^
 ||51.255.9.163^
 ||51.38.247.67^
+||51.77.218.136^
 ||51.77.65.40^
 ||51.79.124.111^
 ||52.229.207.172^
+||52.63.108.110^
+||54.205.245.175^
 ||54.38.65.157^
 ||54.54.43.70^
 ||54.86.87.30^
@@ -736585,7 +736751,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||59.180.147.167^
 ||59.180.147.206^
 ||59.180.147.61^
-||59.180.148.101^
 ||59.180.148.16^
 ||59.180.148.204^
 ||59.180.148.40^
@@ -736908,6 +737073,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||59.96.143.75^
 ||59.96.143.7^
 ||59.96.143.90^
+||59.97.211.87^
 ||59.97.213.85^
 ||59.97.248.124^
 ||59.97.248.127^
@@ -736916,7 +737082,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||59.97.248.167^
 ||59.97.248.171^
 ||59.97.248.17^
-||59.97.248.180^
 ||59.97.248.189^
 ||59.97.248.190^
 ||59.97.248.204^
@@ -736955,6 +737120,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||59.97.249.41^
 ||59.97.249.42^
 ||59.97.249.51^
+||59.97.249.6^
 ||59.97.249.78^
 ||59.97.249.88^
 ||59.97.249.96^
@@ -737122,7 +737288,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.177.1.123^
 ||60.177.137.235^
 ||60.177.183.108^
-||60.177.183.136^
 ||60.177.199.73^
 ||60.177.206.221^
 ||60.177.242.44^
@@ -737138,7 +737303,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.18.111.185^
 ||60.18.111.216^
 ||60.18.127.98^
-||60.18.16.151^
 ||60.18.189.215^
 ||60.18.198.243^
 ||60.18.198.55^
@@ -737167,7 +737331,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.184.130.92^
 ||60.184.200.82^
 ||60.184.201.67^
-||60.184.202.36^
 ||60.184.88.72^
 ||60.186.138.183^
 ||60.186.209.6^
@@ -737186,9 +737349,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.19.210.26^
 ||60.19.211.40^
 ||60.19.211.91^
+||60.19.212.184^
 ||60.19.212.18^
 ||60.19.213.122^
 ||60.19.213.160^
+||60.19.213.47^
 ||60.19.213.66^
 ||60.19.214.124^
 ||60.19.216.186^
@@ -737265,7 +737430,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.214.241.27^
 ||60.214.58.83^
 ||60.214.58.89^
-||60.214.59.175^
 ||60.214.62.213^
 ||60.215.166.157^
 ||60.216.121.136^
@@ -737315,7 +737479,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.22.57.26^
 ||60.22.8.194^
 ||60.22.87.70^
-||60.22.9.165^
 ||60.23.124.249^
 ||60.23.154.251^
 ||60.23.168.43^
@@ -737348,13 +737511,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||60.23.233.5^
 ||60.23.233.72^
 ||60.23.234.219^
-||60.23.234.234^
 ||60.23.234.248^
 ||60.23.234.249^
 ||60.23.234.32^
 ||60.23.234.36^
 ||60.23.234.57^
-||60.23.235.104^
 ||60.23.235.118^
 ||60.23.235.147^
 ||60.23.235.151^
@@ -737435,7 +737596,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.137.200.25^
 ||61.137.200.53^
 ||61.137.201.221^
-||61.137.201.69^
 ||61.137.202.233^
 ||61.137.202.254^
 ||61.137.206.222^
@@ -737451,6 +737611,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.163.144.208^
 ||61.163.147.33^
 ||61.163.148.50^
+||61.163.149.239^
 ||61.163.149.2^
 ||61.163.150.70^
 ||61.163.156.247^
@@ -737548,9 +737709,11 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.52.185.101^
 ||61.52.185.113^
 ||61.52.185.167^
+||61.52.185.235^
 ||61.52.185.34^
 ||61.52.186.211^
 ||61.52.189.254^
+||61.52.190.43^
 ||61.52.192.227^
 ||61.52.193.193^
 ||61.52.195.226^
@@ -737588,6 +737751,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.52.35.233^
 ||61.52.35.70^
 ||61.52.36.98^
+||61.52.37.235^
 ||61.52.38.109^
 ||61.52.38.169^
 ||61.52.39.251^
@@ -737625,6 +737789,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.52.66.64^
 ||61.52.67.151^
 ||61.52.67.195^
+||61.52.68.252^
 ||61.52.69.12^
 ||61.52.70.152^
 ||61.52.78.135^
@@ -737687,6 +737852,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.53.125.128^
 ||61.53.125.219^
 ||61.53.126.37^
+||61.53.126.56^
 ||61.53.127.115^
 ||61.53.127.174^
 ||61.53.127.31^
@@ -737724,7 +737890,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.53.141.87^
 ||61.53.147.188^
 ||61.53.148.197^
-||61.53.149.8^
 ||61.53.15.189^
 ||61.53.150.136^
 ||61.53.150.241^
@@ -737768,6 +737933,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.53.81.98^
 ||61.53.82.240^
 ||61.53.83.129^
+||61.53.84.135^
 ||61.53.84.44^
 ||61.53.84.94^
 ||61.53.84.98^
@@ -737794,6 +737960,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.53.90.234^
 ||61.53.90.46^
 ||61.53.90.98^
+||61.53.91.173^
 ||61.53.91.224^
 ||61.53.92.131^
 ||61.53.92.221^
@@ -737819,6 +737986,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||61.54.193.174^
 ||61.54.193.34^
 ||61.54.201.56^
+||61.54.223.252^
 ||61.54.233.72^
 ||61.54.234.57^
 ||61.54.234.72^
@@ -737877,7 +738045,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||62.60.227.112^
 ||62.60.234.77^
 ||62.82.237.213^
-||62.87.151.53^
 ||62.94.13.193^
 ||63.245.153.41^
 ||63.245.153.71^
@@ -737967,7 +738134,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||6ab746fb57212ca6e1e7b121.imgix.net^
 ||6ae7d77987027fb6113ab10c.imgix.net^
 ||6af3227a926b60443dfa4412.imgix.net^
-||6ak-tehnik.si^
 ||6qz2a.com^
 ||6sim.vip^
 ||6tu2zzl7q5wtdm6icmutlb6ifr7zz3z2svxvieaz7u4pqxrbblc7ltid.onion^
@@ -738031,6 +738197,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||77.236.83.73^
 ||77.237.29.219^
 ||77.238.209.82^
+||77.239.124.102^
+||77.239.124.111^
 ||77.239.124.113^
 ||77.239.124.116^
 ||77.239.124.117^
@@ -738053,6 +738221,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||77.239.124.175^
 ||77.239.124.181^
 ||77.239.124.183^
+||77.239.124.191^
 ||77.239.124.193^
 ||77.239.124.194^
 ||77.239.124.19^
@@ -738077,7 +738246,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||77.90.45.218^
 ||77.90.57.20^
 ||77.90.60.220^
-||78.11.94.15^
 ||78.111.82.210^
 ||78.128.114.166^
 ||78.139.112.74^
@@ -738113,6 +738281,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||78.26.48.85^
 ||78.26.49.249^
 ||78.26.81.99^
+||78.30.244.228^
 ||78.36.11.185^
 ||78.38.120.12^
 ||78.38.123.220^
@@ -738152,6 +738321,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||79.165.88.136^
 ||79.165.94.220^
 ||79.178.0.18^
+||79.178.130.116^
+||79.179.166.54^
 ||79.18.109.155^
 ||79.18.179.132^
 ||79.222.251.178^
@@ -738172,6 +738343,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||79.43.175.22.nip.io^
 ||79.53.178.246^
 ||79.55.180.245^
+||79.76.115.47^
 ||7jp96pkarbujcutq2tngx.ghfdreses2frsza.gt0431.com^
 ||7lm4o3clvjc6.dragonriftplay.com^
 ||8.130.139.100^
@@ -738229,6 +738401,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||80.14.38.66^
 ||80.147.155.189^
 ||80.180.20.213^
+||80.225.250.19^
 ||80.225.83.93^
 ||80.23.51.234^
 ||80.23.51.235^
@@ -738245,7 +738418,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||80.87.206.86^
 ||80.87.206.91^
 ||80.87.206.95^
-||80.89.189.98^
 ||80.94.92.128^
 ||80.94.92.143^
 ||80.94.92.27^
@@ -738267,6 +738439,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||81.163.99.129^
 ||81.168.62.176^
 ||81.17.22.42^
+||81.180.93.53^
+||81.181.113.30^
 ||81.183.91.200^
 ||81.200.217.34^
 ||81.22.42.232^
@@ -738311,6 +738485,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||82.38.4.181^
 ||82.38.65.69^
 ||82.39.155.169^
+||82.41.66.110^
+||82.41.66.5^
 ||82.48.0.193^
 ||82.54.132.207^
 ||82.59.136.23^
@@ -738332,6 +738508,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||83.168.69.95^
 ||83.171.203.211^
 ||83.188.251.9^
+||83.217.16.24^
 ||83.218.189.41^
 ||83.219.1.198^
 ||83.228.109.209^
@@ -738341,12 +738518,14 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||83.254.72.203^
 ||83.68.248.254^
 ||83.68.249.16^
+||83.80.181.225^
 ||84.17.248.14^
 ||84.200.16.52^
 ||84.200.33.163^
 ||84.214.80.208^
 ||84.236.147.129^
 ||84.242.139.154^
+||84.243.185.13^
 ||84.244.11.29^
 ||84.247.139.219^
 ||84.38.133.153^
@@ -738358,6 +738537,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||85.100.206.160^
 ||85.105.125.15^
 ||85.11.161.57^
+||85.11.167.100^
 ||85.11.167.101^
 ||85.11.167.109^
 ||85.11.167.150^
@@ -738366,6 +738546,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||85.11.167.214^
 ||85.11.167.218^
 ||85.11.167.79^
+||85.11.187.145^
 ||85.11.190.230^
 ||85.118.110.115^
 ||85.12.205.35^
@@ -738387,6 +738568,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||85.155.15.114^
 ||85.155.182.44^
 ||85.159.0.251^
+||85.175.101.203^
 ||85.175.114.205^
 ||85.185.55.80^
 ||85.187.82.120^
@@ -738411,6 +738593,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||85.234.100.172^
 ||85.234.100.204^
 ||85.234.100.222^
+||85.234.100.31^
 ||85.234.100.32^
 ||85.234.100.43^
 ||85.234.100.7^
@@ -738427,6 +738610,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||86.38.182.188^
 ||86.38.182.86^
 ||86.89.95.77^
+||86luzljunqtxp7vp.s3.ap-northeast-1.amazonaws.com^
 ||87.106.233.9^
 ||87.106.45.44^
 ||87.106.48.217^
@@ -738486,7 +738670,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||88.246.126.132^
 ||88.248.194.163^
 ||88.249.100.137^
-||88.250.103.55^
 ||88.250.238.6^
 ||88.28.218.163^
 ||88.80.242.177^
@@ -738526,6 +738709,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||89.38.225.193^
 ||89.40.31.72^
 ||89.43.223.227^
+||8gqr5e7vyc3v4vm.s3.ap-south-1.amazonaws.com^
 ||9.160.165.218^
 ||9.160.166.92^
 ||9.247.112.179^
@@ -738568,7 +738752,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||91.205.230.140^
 ||91.208.197.133^
 ||91.209.115.35^
-||91.215.61.181^
 ||91.218.183.174^
 ||91.219.167.155^
 ||91.225.163.226^
@@ -738584,6 +738767,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||91.244.120.190^
 ||91.244.197.89^
 ||91.244.62.159^
+||91.247.124.188^
 ||91.92.188.72^
 ||91.92.242.236^
 ||91.92.34.212^
@@ -738597,12 +738781,14 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||91.92.43.221^
 ||91.92.43.233^
 ||91.92.43.242^
+||91.92.47.138^
 ||91.92.47.156^
 ||91.92.47.62^
 ||91.92.82.180^
 ||91.98.69.73^
 ||92.112.124.119^
 ||92.118.112.100^
+||92.118.230.182^
 ||92.118.39.62^
 ||92.119.165.164^
 ||92.124.120.65^
@@ -738610,6 +738796,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||92.150.82.148^
 ||92.203.169.41^
 ||92.243.113.232^
+||92.243.74.205^
 ||92.246.89.75^
 ||92.248.162.165^
 ||92.248.175.43^
@@ -738619,6 +738806,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||92.42.134.80^
 ||92.63.181.175^
 ||92.63.181.79^
+||93.103.143.102^
 ||93.105.205.92.host.secureserver.net^
 ||93.113.165.202^
 ||93.113.167.49^
@@ -738636,15 +738824,19 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||93.152.220.62^
 ||93.152.221.121^
 ||93.152.221.124^
+||93.152.221.144^
 ||93.152.221.199^
 ||93.152.221.229^
 ||93.152.221.92^
+||93.152.223.209^
 ||93.152.223.215^
 ||93.157.253.209^
 ||93.177.151.72^
 ||93.178.67.247^
 ||93.182.76.169^
 ||93.182.77.20^
+||93.251.235.224^
+||93.251.235.226^
 ||93.39.215.44^
 ||93.43.53.67^
 ||93.55.251.246^
@@ -738665,6 +738857,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.136.82.70^
 ||94.137.37.252^
 ||94.137.54.143^
+||94.142.63.8^
 ||94.154.32.111^
 ||94.154.32.130^
 ||94.154.43.100^
@@ -738685,7 +738878,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.154.43.201^
 ||94.154.43.203^
 ||94.154.43.211^
-||94.154.43.227^
 ||94.154.43.233^
 ||94.154.43.241^
 ||94.154.43.242^
@@ -738696,7 +738888,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.154.43.30^
 ||94.154.43.34^
 ||94.154.43.37^
-||94.154.43.38^
 ||94.154.43.39^
 ||94.154.43.44^
 ||94.154.43.58^
@@ -738704,7 +738895,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.154.43.64^
 ||94.154.43.7^
 ||94.154.43.84^
-||94.154.87.39^
 ||94.156.152.236^
 ||94.156.152.4^
 ||94.156.152.9^
@@ -738712,6 +738902,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.156.166.84^
 ||94.158.158.67^
 ||94.168.120.202^
+||94.183.156.34^
 ||94.183.174.69^
 ||94.183.174.71^
 ||94.183.174.73^
@@ -738727,7 +738918,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.237.117.218^
 ||94.237.59.114^
 ||94.241.30.16^
-||94.241.35.237^
 ||94.244.113.217^
 ||94.244.36.34^
 ||94.249.195.169^
@@ -738744,7 +738934,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||94.26.90.90^
 ||94.28.39.38^
 ||94.42.177.12^
-||94.52.86.60^
 ||94.67.152.120^
 ||94.74.175.26^
 ||94.76.156.101^
@@ -738845,6 +739034,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||95.237.154.159^
 ||95.239.101.161^
 ||95.244.90.77^
+||95.245.75.45^
 ||95.251.248.2^
 ||95.255.114.11^
 ||95.43.75.2^
@@ -738857,6 +739047,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||95.78.112.5^
 ||95.80.171.217^
 ||95.80.77.125^
+||95.82.4.24^
 ||95.83.158.46^
 ||95.9.35.137^
 ||96.1.44.58^
@@ -738870,10 +739061,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||96.246.230.97^
 ||96.44.154.214^
 ||96.44.167.197^
-||96.44.167.210^
 ||96.62.224.246^
 ||96.62.71.22^
 ||96.62.71.5^
+||96.66.24.241^
 ||96.8.112.30^
 ||96.9.87.21^
 ||97.74.91.200^
@@ -739002,8 +739193,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||app41.gerhodd.com^
 ||applestore.host^
 ||appset.autos^
+||apptool63.cc^
 ||aqclqkcfjwbgknkwnvmm.supabase.co^
 ||aqianniao.com^
+||aqua04.tattoo^
 ||arakelian-corner.com^
 ||aranos1.duckdns.org^
 ||arclabio.com^
@@ -739038,6 +739231,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||avalonmc.fun^
 ||avidhosting.uk^
 ||aws-edge-10273753.io^
+||aws-v2-cdn.token.im^
 ||axionasports.com^
 ||axqua.com^
 ||ayub.cptz.wtf^
@@ -739119,9 +739313,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||bloodcheat.com^
 ||bloom-88.com^
 ||bloombertrading.com^
+||blue07.tattoo^
 ||blueprint-71.com^
 ||blueskycheat.com^
-||bmdcompany.com^
 ||bmq1c.hypstock.info^
 ||bmq2c.hypstock.info^
 ||bnbflip.xyz^
@@ -739160,7 +739354,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||build.polysupport.team^
 ||buloru.com^
 ||bumcoinc.site^
-||bun-pullz.b-cdn.net^
 ||bunaisd.screenconnect.com^
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
@@ -739218,6 +739411,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||cdn-4f.hypstock.info^
 ||cdn-cca1b8e4.autoant.net^
 ||cdn.876553.xyz^
+||cdn.file6.goodid.com^
 ||cdn.gomlab.com^
 ||cdn.hypstock.info^
 ||cdn.monther.life^
@@ -739228,6 +739422,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||cdn1.fixiow.icu^
 ||cdn1.hyperfxs.icu^
 ||cdn4324.com^
+||cdnyandex.com^
 ||cdp.wovplaying.help^
 ||cdt.omsules.life^
 ||cdw.omsules.life^
@@ -739257,6 +739452,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||chekcms432.cc^
 ||cheminees-philippe45.com^
 ||chenwangqiao.com^
+||cherry7.tattoo^
 ||chhp.ekkere.icu^
 ||chi.or.kr^
 ||chibomaydan.devs.surf^
@@ -739311,8 +739507,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||configprovider.short.gy^
 ||continentalgroup.net.in^
 ||controliumbt.com^
-||coolairesgroup.com^
 ||coolcams.duckdns.org^
+||coord77.tattoo^
 ||copperlark.cyou^
 ||copyright-proof-97282967.pages.dev^
 ||coreprotector.org^
@@ -739375,7 +739571,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||db-connectors.vercel.app^
 ||db.foodbook.pk^
 ||dc84406c-gei55kj16cf-d1fa3d9fc.fablegrid.cc^
-||dcfpp.com^
 ||dcrun.co.uk^
 ||dcwblida.dz^
 ||dd.feelkls.icu^
@@ -739383,6 +739578,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||dd4c2c-12bc35233b71.reunionstream.cc^
 ||deagroup-ks.com^
 ||deathboundcraft.com^
+||deep77.tattoo^
 ||deffnelreports.bramblequarz.ru^
 ||definiacapital.com^
 ||dek.rzdio.icu^
@@ -739403,7 +739599,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||devs.kantales.life^
 ||dexf5.fixlow.shop^
 ||dezcom.com^
-||dfdghfhddhdhfhdfhdfyhdfdfh.pages.dev^
 ||dfgjnisdjfgnisjdfng.online^
 ||dgenergycorp.screenconnect.com^
 ||dh.1121103.xyz^
@@ -739422,7 +739617,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||divinex.to^
 ||dklak.cam^
 ||dl.1003b.56a.com^
-||dl.2345.com^
 ||dl.atlas101.us.kg^
 ||dl.bloodfoga.xyz^
 ||dl.downloadonly.me^
@@ -739507,7 +739701,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||download.tg1101.com^
 ||download.vertex-software.digital^
 ||download.youlovemybiba.com^
-||download2.huduntech.com^
 ||downloader.exeexe.workers.dev^
 ||downloads.go-xlr.com^
 ||downloads.goxlr.studio^
@@ -739517,10 +739710,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||drbobflower.com^
 ||dreambot.cc^
 ||dreambot.info^
+||dreamwatchevent.com^
 ||drgenov.com^
 ||drift.gerhodd.com^
 ||drift94.gerhodd.com^
 ||driftvps.site^
+||drop.example^
+||drop47.tattoo^
 ||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^
 ||dstats.qzz.io^
 ||dttjjkkllzbvesjzndtp.vercel.app^
@@ -739555,7 +739751,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||dxxpc.lowbrg.help^
 ||dxxs.fixlow.shop^
 ||dyhuiying.com^
-||e2b4u-app.pages.dev^
 ||e76d78a-ab4760-db52-652cd4fy-u43jda.tidepull.cc^
 ||earthquake-retention-formed-gets.trycloudflare.com^
 ||eastcoastmassuerext.cc^
@@ -739566,6 +739761,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||eatcullt.com^
 ||eccvk2xesr.orgsuccession.com^
 ||echallan.uk^
+||echallanwee.shop^
+||echallanwen.qpon^
 ||echallanweo.cam^
 ||echallanwer.shop^
 ||echovoicechat.com^
@@ -739669,6 +739866,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||fibernetperu.pe^
 ||ficus.in^
 ||fil.immortales.life^
+||file-installer.cc^
 ||file-loader.sbs^
 ||file.blackint3.com^
 ||file.celciuscreditor.com^
@@ -739719,13 +739917,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||forgewillow.com^
 ||forspeed.onlinedown.net^
 ||fotoschop.cl^
-||foundrysourcings.co.uk^
 ||foxxdentalpbx.mtechli.com^
 ||fr.mcgrorys.top^
 ||frabjous-truffle-3505f4.netlify.app^
 ||frame-kite.com^
 ||frame97.com^
 ||franfrbar.com^
+||free-software.cc^
 ||freeandcracked.app^
 ||freecitos.lol^
 ||freeclients.net^
@@ -739749,6 +739947,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||fussionmd.com^
 ||fuzerom.cfd^
 ||fz.tiansys.cn^
+||fzsapvpslhme8j.s3.ap-south-1.amazonaws.com^
+||g5newadh2fu6jtsb.s3.ap-south-1.amazonaws.com^
 ||g6.wtf^
 ||galeri3.arkitera.com^
 ||galerisenimutiara.com^
@@ -739760,6 +739960,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||gapi.amplebatch.in.net^
 ||garden-82.com^
 ||gatekeepercore.pro^
+||gathkenya.com^
 ||gatlex.com^
 ||gboutros.howto.rocks^
 ||geaix.com^
@@ -739808,7 +740009,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||go82.gerhodd.com^
 ||gofile.is^
 ||gold-marylee-16.tiiny.site^
-||gonzaskid-1.paiza-user-free.cloud^
 ||goobaaclient.com^
 ||goobaaclient.lovable.app^
 ||goobaaclient.sbs^
@@ -739835,6 +740035,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||guanfangxiazai-oss-cn-singapore-aliyuncs.top^
 ||guanwang1688.oss-ap-southeast-1.aliyuncs.com^
 ||guanwangzhuanyonxiazai-oss-cn-heinglan-aliyuncs.xyz^
+||gwtunnel.sbs^
 ||gyp.hyperseqk.icu^
 ||h-hss-za.co^
 ||hacks.librehub.click^
@@ -739877,10 +740078,12 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||hit.themarqueofficial.com^
 ||hitman-pro.ru^
 ||hitstation.nl^
+||hivedeck-x4163.pages.dev^
 ||hjha.ao^
 ||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
 ||hn-kipor.com^
 ||hnjgdl.geps.glodon.com^
+||hoadeptuoi.com^
 ||hobobot.net^
 ||holimain.online^
 ||hollingsworth-kelley.com^
@@ -739912,7 +740115,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||hp.kipifs.icu^
 ||hp.kiptip.icu^
 ||hp.mergeps.icu^
-||hpfile.cyou^
 ||hponline.run.place^
 ||hpp.duxlip.icu^
 ||hrgewrws.cc^
@@ -739924,6 +740126,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||hya.codedevfuture.buzz^
 ||hylrukrxwfwbooknmtyx.supabase.co^
 ||hyp.hyperseqk.icu^
+||hyperfinex.to^
 ||hystericproject.xyz^
 ||hzwbl.com^
 ||hzxcaq-github-io.pages.dev^
@@ -739946,7 +740149,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||ilovesosaiem.pages.dev^
 ||im-quirky.com^
 ||imansport.ir^
-||imap.usslimsounds.com^
 ||img-codes-cloude.info^
 ||immortaldefense.biz^
 ||immortales.fun^
@@ -739985,9 +740187,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||j-0-09g-9bh-h-ggf-1324992141.cos.ap-bangkok.myqcloud.com^
 ||j7tracker.gb.net^
 ||jagexlauncher.net^
-||jalebel7abeb.com^
 ||java.omsules.life^
 ||javb.omsules.life^
+||jawaratekno.com^
 ||jcsncorp.screenconnect.com^
 ||jd-forever.com^
 ||jdaram.com^
@@ -740049,7 +740251,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||kmfmuvccspkiqucbiszb.supabase.co^
 ||kn.devmicro7.workers.dev^
 ||kommunal-vergabe.de^
-||kong07.s3.us-east-1.amazonaws.com^
 ||konsor.ru^
 ||kop4r.com^
 ||koreanuniversal.com^
@@ -740066,13 +740267,12 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||krungsriv1.com^
 ||krypton-client.lol^
 ||kryptonclient-donutsmp.com^
-||kryptonclient.lol^
-||kryptonclient.vip^
 ||kryptonclientcrack.lovable.app^
 ||kryptonclientplus.lovable.app^
 ||kryptonhub.netlify.app^
 ||kryptonofficial.org^
 ||kryptonv2-v1.lovable.app^
+||kss-kwt.cam^
 ||kst.omsules.life^
 ||ktrced.top^
 ||kuaifase-me.cn^
@@ -740107,6 +740307,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||lebang.si^
 ||legal-proof-document-42326721.pages.dev^
 ||lehmann-autohaus.de^
+||leiflund.com^
 ||leindisncieamrocea-1341831283.cos.sa-saopaulo.myqcloud.com^
 ||leisureconnecting.com^
 ||lemonbalmstele.net^
@@ -740116,6 +740317,8 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||librehub.click^
 ||license-gateway.cc^
 ||license-gateway.sbs^
+||licrafta.com^
+||lieae2h63yte59.s3.ap-south-1.amazonaws.com^
 ||liesetaler.de^
 ||lightcord.net^
 ||lightcord.one^
@@ -740125,6 +740328,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||linenquill.com^
 ||lingering-cloud-8a93.zinhoooo.workers.dev^
 ||link.gerhodd.com^
+||linkspace.su^
 ||linuxutil5.pages.dev^
 ||lists-pro-galaxy-bigger.trycloudflare.com^
 ||livinginpurpose.co.za^
@@ -740156,6 +740360,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||luxapi.icu^
 ||lvr-system.de^
 ||lvz-system.de^
+||m-parivahangov.pages.dev^
 ||m.gizabet908.com^
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
@@ -740173,6 +740378,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||mailto-carmen-connected-paying.trycloudflare.com^
 ||makemewin.club^
 ||maltavps.online^
+||malupieng.com.br^
 ||manmenduster.online^
 ||maple30.com^
 ||maplezenith.live^
@@ -740258,7 +740464,9 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||mparivahaann08.duckdns.org^
 ||mparivahan-nxtgen10.org^
 ||mparivahan.nextgenn.link^
+||mparivahan.nextgenn.site^
 ||mparivahanchallan.org^
+||mparivahanchallan0001.duckdns.org^
 ||mparivahannextgenm.org^
 ||mparivahannxtgen.org^
 ||mparivahanviewdash.digital^
@@ -740267,6 +740475,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||mprivahanan.duckdns.org^
 ||mrsweaterltd.com^
 ||msdnn.anondns.net^
+||msidelivsys.com^
 ||msoftdatastore.z22.web.core.windows.net^
 ||msud148.com^
 ||muledo.com^
@@ -740318,6 +740527,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||nextgebmparivahan-m8.net^
 ||nextgenmparivahan.online^
 ||nextgenmparivahan.qpon^
+||nextgenmpariwahan.pages.dev^
 ||nextlevelagency.com^
 ||nexuismods.com^
 ||nfadealer.top^
@@ -740381,7 +740591,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||official-anubis.netlify.app^
 ||ohhhhhmoney.com^
 ||ohwcadvisor.com^
-||oim.doganltd.com.tr^
 ||oj44472.com^
 ||ojang.pe.kr^
 ||ok3.hypstock.info^
@@ -740437,8 +740646,10 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||outpost.co.ke^
 ||overkill-client.com^
 ||owr4u.com^
+||oys0ro.static.otenet.gr^
 ||oz-courses.com^
 ||p3.zbjimg.com^
+||p5uspupjlh3l51.s3.ap-south-1.amazonaws.com^
 ||paccbet.pages.dev^
 ||pakdigital.org^
 ||palharesinformatica.com.br^
@@ -740536,6 +740747,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||profileone.jo3.org^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||programandojuntos.us.tempcloudsite.com^
+||programloader.click^
 ||proishestviyagoodru.vercel.app^
 ||projetodegente.com^
 ||promotedial.com^
@@ -740596,7 +740808,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||pub-deebd68623a947eebf94757bdf8f090b.r2.dev^
 ||pub-e33c72ad3ac74028914da0187313eeb3.r2.dev^
 ||pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev^
-||pub-e95a23a0e3944ef49a26647f1ec168e0.r2.dev^
 ||pub-ec081eb0fab74385a17d8d77afeeda3b.r2.dev^
 ||pub-ecb7161ffc7a4a67bdd8761583e21d16.r2.dev^
 ||pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev^
@@ -740678,6 +740889,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||rectanglevanmanor84.github.io^
 ||red-defeated-bass-280.mypinata.cloud^
 ||redeamazoniaazul.org^
+||redvex.lol^
 ||redxcvfsdgth.info^
 ||reefrapids4241.vercel.app^
 ||refining.qpon^
@@ -740706,6 +740918,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||riftbornesoftware.com^
 ||rights-abuse-proof-57008194.pages.dev^
 ||rigmod.net^
+||rishade.pro^
 ||rmm.smartscreen.lifestyle^
 ||rmp.computer^
 ||ro-shade.lol^
@@ -740722,14 +740935,15 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||robloxsupp.eu^
 ||roblxploit.com^
 ||roboth.ir^
+||robrun.cloud^
 ||robrunexp.pro^
 ||rockymountainstoneart.screenconnect.com^
 ||roclone.com^
+||rolabs.pro^
 ||romeopirlanta.com^
 ||rominvestitor.com^
 ||romulti.app^
 ||romulti.me^
-||roptik.com^
 ||roshade.app^
 ||roshadedownload.icu^
 ||roshadedownloader.icu^
@@ -740831,11 +741045,13 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||servoxs.com^
 ||setorderta.rest^
 ||setup31.gerhodd.com^
+||setuptool.cc^
 ||severidades.cfd^
 ||sevinete.fixlow.shop^
 ||sevt.mcgrorys.top^
 ||sg123.net^
 ||sgeseducation.com^
+||sgivertise.xyz^
 ||sgwv.jp^
 ||sh-mylike.com^
 ||shaderzne.b-cdn.net^
@@ -740843,19 +741059,19 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||shadowbot-dih.pages.dev^
 ||shandysip.com^
 ||shanxisaide.com^
+||shbetq.com^
 ||shelfmodes.com^
 ||shenzhenzhuce.com^
 ||shift.gerhodd.com^
+||shiksharatna.com^
 ||shiny-morning-e2c1.firma2.workers.dev^
 ||shipminttracking.net^
 ||shqdown.ggzuhao.com^
-||shwe5.com^
 ||sidebyside26.org^
 ||siedle-balkan.com^
 ||sierra.gerhodd.com^
 ||sigmaclient.net^
 ||sigmaclient.org^
-||signageinsignia.co.za^
 ||silver-hubdachwohnwagen.de^
 ||simplecheck.online^
 ||simplecopseholding.com^
@@ -740872,6 +741088,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||sk-comtel.com^
 ||skcrss.icu^
 ||skmac811.com^
+||skroc.pl^
 ||skyblock-addons.com^
 ||skyblock-addons.org^
 ||skyblock-extras.org^
@@ -740899,7 +741116,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||soft-place.top^
 ||soft-queen-7e9a.maggiejonhson23.workers.dev^
 ||soft.110route.com^
-||soft.wsyhn.com^
 ||softbank126023203236.bbtec.net^
 ||softdl.360tpcdn.com^
 ||softdl2.360tpcdn.com^
@@ -741075,6 +741291,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||threedrows.net^
 ||threejrev.com^
 ||tiacreation.club^
+||tide65.tattoo^
 ||tip83.at^
 ||tip85.at^
 ||tip87.at^
@@ -741094,6 +741311,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||tom.eqraa.org.sa^
 ||tom2.mitechsystems.net^
 ||tool.nffnj.workers.dev^
+||toolix.me^
 ||toolkit-donwload-app.rest^
 ||tools.bombay.st^
 ||tools.lumma.cy^
@@ -741117,6 +741335,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||tresoctavos.com.mx^
 ||tribot.co.uk^
 ||trickgs-demo.vercel.app^
+||trip98.at^
 ||trmi25t.com^
 ||tronzadorasnng.com^
 ||trtmyanmar.com^
@@ -741208,7 +741427,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||velmasqwxri.shop^
 ||velmontriq.net^
 ||veloxgame.su^
-||velvetcanyonline.xyz^
 ||veod1.hypstock.info^
 ||vergabe-bund.de^
 ||vergabe-stelle.de^
@@ -741254,6 +741472,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||watchwithme.io^
 ||watt-n8n.duckdns.org^
 ||wda.messag.life^
+||wearsilent.com^
 ||web-managerautomationsetup.es^
 ||webpagehelp.online^
 ||webrezpro.me^
@@ -741288,6 +741507,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||windo.oss-cn-hongkong.aliyuncs.com^
 ||windomstatetheater.com^
 ||windows-defender.cc^
+||windows-installer.pro^
 ||windriversfiles.imeitools.com^
 ||wintweakers.com^
 ||winx64-letskauliian-1374029367.cos.ap-tokyo.myqcloud.com^
@@ -741366,6 +741586,7 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||zaluposs.com^
 ||zamilgroups.com^
 ||zanderrealestate.com^
+||zbvision.com^
 ||zelario-env.vercel.app^
 ||zenithsgroupadvisor.com^
 ||zhigao5191.com^
@@ -741374,7 +741595,6 @@ msm-wroclaw.pl##+js(noeval-if, _0x)
 ||zidongdazi.pages.dev^
 ||ziio.oss-ap-southeast-1.aliyuncs.com^
 ||zimzar.site^
-||zingotext.pages.dev^
 ||zip.dailytechinsight.com^
 ||zone21.gerhodd.com^
 ||zsdrt67ki834567.mypressonline.com^
